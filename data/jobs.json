@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at": "2026-11-20T18:36:46Z",
-  "total": 397,
+  "generated_at": "2026-11-21T17:33:11Z",
+  "total": 462,
   "niches": [
    {
     "id": "video",
@@ -74,7 +74,7 @@
     "name": "RemoteOK",
     "home": "https://remoteok.com",
     "ok": true,
-    "fetched": 98,
+    "fetched": 100,
     "kept": 3
    },
    {
@@ -88,22 +88,23 @@
     "name": "Himalayas",
     "home": "https://himalayas.app",
     "ok": true,
-    "fetched": 686,
-    "kept": 342
+    "fetched": 597,
+    "kept": 403,
+    "note": "limite de consultas alcanzado; resultados parciales"
    },
    {
     "name": "We Work Remotely",
     "home": "https://weworkremotely.com",
     "ok": true,
-    "fetched": 97,
-    "kept": 15
+    "fetched": 98,
+    "kept": 14
    },
    {
     "name": "Jobicy",
     "home": "https://jobicy.com",
     "ok": true,
-    "fetched": 157,
-    "kept": 40
+    "fetched": 183,
+    "kept": 44
    },
    {
     "name": "Working Nomads",
@@ -137,7 +138,7 @@
     "ats": "greenhouse",
     "home": "https://job-boards.greenhouse.io/apolloio",
     "ok": true,
-    "open": 46,
+    "open": 45,
     "candidates": 1,
     "kept": 0
    },
@@ -182,7 +183,7 @@
     "ats": "ashby",
     "home": "https://jobs.ashbyhq.com/helpscout",
     "ok": true,
-    "open": 6,
+    "open": 5,
     "candidates": 1,
     "kept": 0
    },
@@ -191,7 +192,7 @@
     "ats": "ashby",
     "home": "https://jobs.ashbyhq.com/jobber",
     "ok": true,
-    "open": 36,
+    "open": 35,
     "candidates": 1,
     "kept": 0
    },
@@ -254,8 +255,8 @@
     "ats": "greenhouse",
     "home": "https://job-boards.greenhouse.io/stripe",
     "ok": true,
-    "open": 779,
-    "candidates": 17,
+    "open": 778,
+    "candidates": 16,
     "kept": 0
    },
    {
@@ -270,6 +271,404 @@
   ]
  },
  "jobs": [
+  {
+   "id": "05530ccd17d5",
+   "title": "Risk Operations Specialist, AMER",
+   "company": "Binance",
+   "url": "https://jobicy.com/jobs/163691-risk-operations-specialist-amer",
+   "source": "Jobicy",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Jobicy",
+     "url": "https://jobicy.com/jobs/163691-risk-operations-specialist-amer",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-21T14:26:52Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": null,
+   "niches": [
+    "ops"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Argentina",
+    "Costa Rica",
+    "Mexico"
+   ],
+   "location": "Argentina, Costa Rica, Mexico",
+   "type": "Full-Time",
+   "salary": "",
+   "tags": [
+    "Legal & Compliance"
+   ]
+  },
+  {
+   "id": "61d62882a3d5",
+   "title": "Investment fund Operations Coordinator",
+   "company": "Kinship Ventures",
+   "url": "https://himalayas.app/companies/kinship-ventures/jobs/investment-fund-operations-coordinator",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/kinship-ventures/jobs/investment-fund-operations-coordinator",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-21T12:48:27Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2027-01-20T12:48:26Z",
+   "niches": [
+    "ops"
+   ],
+   "scope": "worldwide",
+   "countries": [],
+   "location": "Worldwide",
+   "type": "Contractor",
+   "salary": "USD 4k-5.5k / month",
+   "tags": []
+  },
+  {
+   "id": "ef2b815c7553",
+   "title": "SaaS Implementation & Client Onboarding Specialist (LATAM)",
+   "company": "VAme Ltd",
+   "url": "https://himalayas.app/companies/vame-ltd/jobs/saas-implementation-client-onboarding-specialist",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/vame-ltd/jobs/saas-implementation-client-onboarding-specialist",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-21T12:07:39Z",
+   "first_seen": "2026-11-19T18:59:01Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2026-12-18T05:50:07Z",
+   "niches": [
+    "onboarding"
+   ],
+   "scope": "worldwide",
+   "countries": [],
+   "location": "Worldwide",
+   "type": "Full Time",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "615b1c741ace",
+   "title": "Mid-level/Senior Business Development Representative (Outbound & ABM)",
+   "company": "Cheesecake Labs",
+   "url": "https://himalayas.app/companies/cheesecake-labs/jobs/mid-level-senior-business-development-representative-outbound-abm",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/cheesecake-labs/jobs/mid-level-senior-business-development-representative-outbound-abm",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-21T06:25:56Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2027-01-20T06:25:56Z",
+   "niches": [
+    "sales"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil",
+   "type": "Full Time",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "8234b8379ec4",
+   "title": "Operations Analyst",
+   "company": "Caylent",
+   "url": "https://jobicy.com/jobs/156243-operations-analyst",
+   "source": "Jobicy",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Jobicy",
+     "url": "https://jobicy.com/jobs/156243-operations-analyst",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-21T03:25:22Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": null,
+   "niches": [
+    "ops"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Argentina"
+   ],
+   "location": "Argentina",
+   "type": "Full-Time",
+   "salary": "",
+   "tags": [
+    "Product & Operations"
+   ]
+  },
+  {
+   "id": "89a07148f58f",
+   "title": "Sales & Marketing Operations Specialist - Mexico",
+   "company": "Brafton",
+   "url": "https://jobicy.com/jobs/156205-sales-marketing-operations-specialist-mexico",
+   "source": "Jobicy",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Jobicy",
+     "url": "https://jobicy.com/jobs/156205-sales-marketing-operations-specialist-mexico",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-21T03:20:37Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": null,
+   "niches": [
+    "ops"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Mexico"
+   ],
+   "location": "Mexico",
+   "type": "Contract",
+   "salary": "",
+   "tags": [
+    "Marketing & Sales"
+   ]
+  },
+  {
+   "id": "ff8123c214b0",
+   "title": "Graduate Customer Success Manager",
+   "company": "Canonical",
+   "url": "https://jobicy.com/jobs/153669-graduate-customer-success-manager",
+   "source": "Jobicy",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Jobicy",
+     "url": "https://jobicy.com/jobs/153669-graduate-customer-success-manager",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-21T03:10:24Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": null,
+   "niches": [
+    "cs"
+   ],
+   "scope": "worldwide",
+   "countries": [],
+   "location": "Anywhere",
+   "type": "Full-Time",
+   "salary": "",
+   "tags": [
+    "Customer Support & Success"
+   ]
+  },
+  {
+   "id": "59882f3560fc",
+   "title": "SEO Customer Success Manager – Enterprise Accounts",
+   "company": "Search Atlas",
+   "url": "https://himalayas.app/companies/search-atlas/jobs/seo-customer-success-manager-enterprise-accounts-2171995798",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/search-atlas/jobs/seo-customer-success-manager-enterprise-accounts-2171995798",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-21T02:28:32Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2027-01-20T02:28:30Z",
+   "niches": [
+    "cs"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Argentina",
+    "Bolivia",
+    "Brazil",
+    "Chile",
+    "Colombia",
+    "Costa Rica",
+    "Cuba",
+    "Dominican Republic",
+    "Ecuador",
+    "El Salvador",
+    "Guatemala",
+    "Honduras",
+    "Mexico",
+    "Nicaragua",
+    "Panama",
+    "Paraguay",
+    "Peru",
+    "Uruguay",
+    "Venezuela"
+   ],
+   "location": "Albania, Andorra, Anguilla, Antigua and Barbuda, Argentina, Aruba, Austria, Bahamas, Barba",
+   "type": "Full Time",
+   "salary": "USD 17-28 / hour",
+   "tags": []
+  },
+  {
+   "id": "9c89779c0f67",
+   "title": "Senior AI Automation Engineer",
+   "company": "Helpware",
+   "url": "https://himalayas.app/companies/helpware/jobs/senior-ai-automation-engineer",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/helpware/jobs/senior-ai-automation-engineer",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-20T21:41:06Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2027-01-19T21:41:05Z",
+   "niches": [
+    "ai"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Argentina",
+    "Brazil",
+    "Mexico"
+   ],
+   "location": "Argentina, Brazil, Mexico, Poland, Ukraine",
+   "type": "Full Time",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "bcd5c6c0890c",
+   "title": "Video Editor",
+   "company": "WOW Remote Teams",
+   "url": "https://himalayas.app/companies/wow-remote-teams/jobs/video-editor-746434626",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/wow-remote-teams/jobs/video-editor-746434626",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-20T19:04:26Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2027-01-19T19:04:25Z",
+   "niches": [
+    "video"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Argentina",
+    "Bolivia",
+    "Brazil",
+    "Chile",
+    "Colombia",
+    "Costa Rica",
+    "Cuba",
+    "Dominican Republic",
+    "Ecuador",
+    "El Salvador",
+    "Guatemala",
+    "Honduras",
+    "Mexico",
+    "Nicaragua",
+    "Panama",
+    "Paraguay",
+    "Peru",
+    "Uruguay",
+    "Venezuela"
+   ],
+   "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Boliv",
+   "type": "Part Time",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "6d8ef7a6a0d3",
+   "title": "Learning Operations Specialist",
+   "company": "HireBoost",
+   "url": "https://himalayas.app/companies/hireboost/jobs/learning-operations-specialist",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/hireboost/jobs/learning-operations-specialist",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-20T19:01:33Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2027-01-19T19:01:33Z",
+   "niches": [
+    "ops"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Argentina",
+    "Brazil",
+    "Chile",
+    "Colombia",
+    "Costa Rica"
+   ],
+   "location": "Argentina, Brazil, Chile, Colombia, Costa Rica",
+   "type": "Full Time",
+   "salary": "USD 2.8k-3.3k / month",
+   "tags": []
+  },
   {
    "id": "0fb54eab997a",
    "title": "Field & Partner Marketing Manager, Public Sector",
@@ -318,7 +717,7 @@
    ],
    "posted": "2026-11-20T18:32:14Z",
    "first_seen": "2026-11-20T18:36:46Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-20T18:32:14Z",
    "niches": [
     "cs"
@@ -378,7 +777,7 @@
    ],
    "posted": "2026-11-20T18:31:01Z",
    "first_seen": "2026-11-20T18:36:46Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-20T18:31:01Z",
    "niches": [
     "cs"
@@ -408,7 +807,7 @@
    ],
    "posted": "2026-11-20T18:30:52Z",
    "first_seen": "2026-11-20T18:36:46Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-20T18:30:52Z",
    "niches": [
     "cs"
@@ -417,6 +816,38 @@
    "countries": [],
    "location": "Anywhere in the World",
    "type": "Full-Time",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "c4f4ed68138f",
+   "title": "Enterprise Customer Success Manager (Expansão)",
+   "company": "VExpenses",
+   "url": "https://himalayas.app/companies/vexpenses/jobs/enterprise-customer-success-manager-expansao",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/vexpenses/jobs/enterprise-customer-success-manager-expansao",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-20T14:50:46Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2027-01-19T14:50:45Z",
+   "niches": [
+    "cs"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil",
+   "type": "Full Time",
    "salary": "",
    "tags": []
   },
@@ -438,7 +869,7 @@
    ],
    "posted": "2026-11-20T08:10:06Z",
    "first_seen": "2026-11-20T18:36:46Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-19T08:10:05Z",
    "niches": [
     "marketing"
@@ -488,7 +919,7 @@
    ],
    "posted": "2026-11-20T06:28:01Z",
    "first_seen": "2026-11-20T18:36:46Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": null,
    "niches": [
     "sales"
@@ -520,7 +951,7 @@
    ],
    "posted": "2026-11-20T05:07:00Z",
    "first_seen": "2026-11-20T18:36:46Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-19T05:07:00Z",
    "niches": [
     "sales"
@@ -553,6 +984,38 @@
    "tags": []
   },
   {
+   "id": "45d7519c5f4e",
+   "title": "Full-Stack AI Developer | Claude, n8n & AI Agents",
+   "company": "Design Shopp",
+   "url": "https://himalayas.app/companies/design-shopp/jobs/full-stack-ai-developer-claude-n8n-ai-agents",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/design-shopp/jobs/full-stack-ai-developer-claude-n8n-ai-agents",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-20T05:03:22Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2027-01-19T05:03:21Z",
+   "niches": [
+    "ai"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil, Canada, Philippines",
+   "type": "Full Time",
+   "salary": "",
+   "tags": []
+  },
+  {
    "id": "08f51050f15e",
    "title": "Mid Market Onboarding Coach",
    "company": "Cloudbeds",
@@ -570,7 +1033,7 @@
    ],
    "posted": "2026-11-20T03:25:21Z",
    "first_seen": "2026-11-20T18:36:46Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": null,
    "niches": [
     "onboarding"
@@ -602,7 +1065,7 @@
    ],
    "posted": "2026-11-20T03:20:22Z",
    "first_seen": "2026-11-20T18:36:46Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": null,
    "niches": [
     "copy"
@@ -615,6 +1078,38 @@
    "tags": [
     "Content & Editorial"
    ]
+  },
+  {
+   "id": "18038d50bf58",
+   "title": "Pessoa Consultora de Customer Success Pleno | Implantação - Produto IA",
+   "company": "Carreiras Simples Dental",
+   "url": "https://himalayas.app/companies/carreiras-simples-dental/jobs/pessoa-consultora-de-customer-success-pleno-implantacao-produto-ia",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/carreiras-simples-dental/jobs/pessoa-consultora-de-customer-success-pleno-implantacao-produto-ia",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-20T03:03:17Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2027-01-19T03:03:05Z",
+   "niches": [
+    "cs"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil",
+   "type": "Full Time",
+   "salary": "",
+   "tags": []
   },
   {
    "id": "2578e54c372d",
@@ -706,7 +1201,7 @@
    ],
    "posted": "2026-11-20T00:23:37Z",
    "first_seen": "2026-11-20T18:36:46Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-19T00:23:37Z",
    "niches": [
     "ai"
@@ -714,6 +1209,38 @@
    "scope": "worldwide",
    "countries": [],
    "location": "Worldwide",
+   "type": "Full Time",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "e04d6654322d",
+   "title": "Performance Video Editor",
+   "company": "Darkroom",
+   "url": "https://himalayas.app/companies/darkroom/jobs/performance-video-editor",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/darkroom/jobs/performance-video-editor",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-20T00:23:17Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2027-01-19T00:23:16Z",
+   "niches": [
+    "video"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil, Portugal, Spain",
    "type": "Full Time",
    "salary": "",
    "tags": []
@@ -818,6 +1345,38 @@
    "location": "Argentina",
    "type": "Full Time",
    "salary": "",
+   "tags": []
+  },
+  {
+   "id": "afaa8bcfdeee",
+   "title": "French Bilingual Sales Development Representative (SDR) / Appointment Setter | 2",
+   "company": "Wing Assistant",
+   "url": "https://himalayas.app/companies/wing-assistant/jobs/french-bilingual-sales-development-representative-sdr-appointment-setter-2",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/wing-assistant/jobs/french-bilingual-sales-development-representative-sdr-appointment-setter-2",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-19T21:42:13Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2027-01-18T21:42:12Z",
+   "niches": [
+    "sales"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil",
+   "type": "Part Time",
+   "salary": "USD 1.1k / month",
    "tags": []
   },
   {
@@ -991,6 +1550,40 @@
    "tags": []
   },
   {
+   "id": "850497fb6b28",
+   "title": "Head of Marketing",
+   "company": "Wikimedia Foundation",
+   "url": "https://himalayas.app/companies/wikimedia-foundation/jobs/head-of-marketing",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/wikimedia-foundation/jobs/head-of-marketing",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-19T18:17:23Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2026-12-19T16:58:56Z",
+   "niches": [
+    "leadership"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil",
+    "Colombia",
+    "Mexico"
+   ],
+   "location": "Brazil, Canada, Colombia, France, Germany, Ghana, India, Indonesia, Italy, Kenya, Mexico, ",
+   "type": "Full Time",
+   "salary": "USD 143.478k-217.585k / year",
+   "tags": []
+  },
+  {
    "id": "c4360b818a19",
    "title": "Senior Motion Designer",
    "company": "Novra",
@@ -1037,6 +1630,71 @@
    ],
    "location": "Albania, Andorra, Anguilla, Antigua and Barbuda, Argentina, Armenia, Aruba, Austria, Azerb",
    "type": "Full Time",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "797fc158db93",
+   "title": "Analista de Customer Success - Foco em Onboarding de Clientes",
+   "company": "Flash",
+   "url": "https://himalayas.app/companies/flashapp-com/jobs/analista-de-customer-success-foco-em-onboarding-de-clientes",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/flashapp-com/jobs/analista-de-customer-success-foco-em-onboarding-de-clientes",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-19T18:13:53Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2027-01-01T16:58:10Z",
+   "niches": [
+    "cs",
+    "onboarding"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil",
+   "type": "Full Time",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "2373464c3c9b",
+   "title": "Social Media Copywriter",
+   "company": "My Hero VA",
+   "url": "https://himalayas.app/companies/my-hero-va/jobs/social-media-copywriter",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/my-hero-va/jobs/social-media-copywriter",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-19T18:11:10Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2026-12-07T01:37:16Z",
+   "niches": [
+    "copy"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil",
+   "type": "Part Time",
    "salary": "",
    "tags": []
   },
@@ -1330,6 +1988,70 @@
    "tags": []
   },
   {
+   "id": "d05edc09e5a2",
+   "title": "Instagram Viral Content Copywriter",
+   "company": "Impact Clients",
+   "url": "https://himalayas.app/companies/impact-clients/jobs/instagram-viral-content-copywriter",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/impact-clients/jobs/instagram-viral-content-copywriter",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-19T18:06:19Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2027-01-17T17:06:53Z",
+   "niches": [
+    "copy"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil, Philippines, Poland, Slovenia, Switzerland",
+   "type": "Full Time",
+   "salary": "USD 2.5k-5k / month",
+   "tags": []
+  },
+  {
+   "id": "f4b30efeded3",
+   "title": "YouTube Scriptwriter - Mr. Spherical",
+   "company": "Telos Media",
+   "url": "https://himalayas.app/companies/telos-media/jobs/youtube-scriptwriter-mr-spherical",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/telos-media/jobs/youtube-scriptwriter-mr-spherical",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-19T18:06:19Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2027-01-17T17:06:19Z",
+   "niches": [
+    "copy"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil",
+   "type": "Part Time",
+   "salary": "",
+   "tags": []
+  },
+  {
    "id": "fc91e34173a8",
    "title": "Business Development Representative",
    "company": "Canonical",
@@ -1440,6 +2162,105 @@
    "tags": []
   },
   {
+   "id": "7ffbef0116a1",
+   "title": "Network Monitoring & Automation Engineer (SolarWinds + Meraki)",
+   "company": "Unisys",
+   "url": "https://himalayas.app/companies/unisys/jobs/network-monitoring-automation-engineer-solarwinds-meraki",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/unisys/jobs/network-monitoring-automation-engineer-solarwinds-meraki",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-19T17:59:23Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2026-11-22T22:36:09Z",
+   "niches": [
+    "ai"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil",
+   "type": "Full Time",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "e67adbb73480",
+   "title": "Web Developer – Profit-Tech",
+   "company": "Profit-Tech",
+   "url": "https://himalayas.app/companies/profit-tech/jobs/web-developer-profit-tech",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/profit-tech/jobs/web-developer-profit-tech",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-19T17:59:10Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2026-12-01T10:57:00Z",
+   "niches": [
+    "web"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil",
+   "type": "Full Time",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "33b209f0ebef",
+   "title": "Inside Sales Representative",
+   "company": "Pavago",
+   "url": "https://himalayas.app/companies/pavago/jobs/inside-sales-representative-9305432606",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/pavago/jobs/inside-sales-representative-9305432606",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-19T17:58:54Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2026-12-01T19:23:45Z",
+   "niches": [
+    "sales"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil",
+    "Colombia",
+    "Costa Rica",
+    "Mexico"
+   ],
+   "location": "Brazil, Colombia, Costa Rica, Mexico",
+   "type": "Full Time",
+   "salary": "",
+   "tags": []
+  },
+  {
    "id": "664e758d2cb5",
    "title": "Sales Development Representative (SDR)",
    "company": "Pirsonal",
@@ -1507,7 +2328,7 @@
    ],
    "posted": "2026-11-19T17:49:30Z",
    "first_seen": "2026-11-02T11:09:04Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-01T22:37:32Z",
    "niches": [
     "sales"
@@ -1540,6 +2361,38 @@
    "tags": []
   },
   {
+   "id": "32f3e5d39999",
+   "title": "Inside Sales",
+   "company": "Pearson",
+   "url": "https://himalayas.app/companies/pearson/jobs/inside-sales",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/pearson/jobs/inside-sales",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-19T17:47:57Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2026-12-01T19:25:38Z",
+   "niches": [
+    "sales"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil",
+   "type": "Full Time",
+   "salary": "",
+   "tags": []
+  },
+  {
    "id": "9cecf081808c",
    "title": "Senior Executive Assistant to C-Suite (Legal / Law Firms)",
    "company": "Tandem Bridge Talent",
@@ -1557,7 +2410,7 @@
    ],
    "posted": "2026-11-19T17:47:25Z",
    "first_seen": "2026-10-24T10:42:22Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-10T23:50:44Z",
    "niches": [
     "admin"
@@ -1607,7 +2460,7 @@
    ],
    "posted": "2026-11-19T17:47:25Z",
    "first_seen": "2026-10-24T10:42:22Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-11T05:14:56Z",
    "niches": [
     "admin"
@@ -1635,6 +2488,42 @@
     "Venezuela"
    ],
    "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Boliv",
+   "type": "Full Time",
+   "salary": "USD 1k-4k / month",
+   "tags": []
+  },
+  {
+   "id": "cda69a661fd3",
+   "title": "Senior Executive Assistant",
+   "company": "Tandem Bridge Talent",
+   "url": "https://himalayas.app/companies/tandem-bridge-talent/jobs/senior-executive-assistant",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/tandem-bridge-talent/jobs/senior-executive-assistant",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-19T17:47:25Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2026-12-11T15:22:53Z",
+   "niches": [
+    "admin"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Argentina",
+    "Brazil",
+    "Colombia",
+    "Guatemala",
+    "Mexico"
+   ],
+   "location": "Argentina, Brazil, Colombia, Guatemala, Mexico",
    "type": "Full Time",
    "salary": "USD 1k-4k / month",
    "tags": []
@@ -1817,7 +2706,7 @@
    ],
    "posted": "2026-11-19T17:33:59Z",
    "first_seen": "2026-10-19T19:01:20Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-09T11:25:32Z",
    "niches": [
     "video"
@@ -1867,7 +2756,7 @@
    ],
    "posted": "2026-11-19T17:33:59Z",
    "first_seen": "2026-10-19T19:01:20Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-09T03:57:05Z",
    "niches": [
     "video"
@@ -1900,6 +2789,38 @@
    "tags": []
   },
   {
+   "id": "28aaa9150a6c",
+   "title": "AI Video Editor/Creator for a US DTC Brand",
+   "company": "Paired",
+   "url": "https://himalayas.app/companies/paired-so/jobs/ai-video-editor-creator-for-a-us-dtc-brand",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/paired-so/jobs/ai-video-editor-creator-for-a-us-dtc-brand",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-19T17:33:59Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2026-12-08T17:16:46Z",
+   "niches": [
+    "video"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil",
+   "type": "Full Time",
+   "salary": "",
+   "tags": []
+  },
+  {
    "id": "8113ca876c1a",
    "title": "Inside Sales Representative",
    "company": "The Studio",
@@ -1917,7 +2838,7 @@
    ],
    "posted": "2026-11-19T17:33:40Z",
    "first_seen": "2026-10-21T16:49:48Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-17T11:08:01Z",
    "niches": [
     "sales"
@@ -1967,7 +2888,7 @@
    ],
    "posted": "2026-11-19T17:32:47Z",
    "first_seen": "2026-11-02T11:09:04Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-10T10:42:32Z",
    "niches": [
     "ops"
@@ -2064,7 +2985,7 @@
    ],
    "posted": "2026-11-19T17:30:49Z",
    "first_seen": "2026-11-02T11:09:04Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-10T14:28:04Z",
    "niches": [
     "video"
@@ -2114,7 +3035,7 @@
    ],
    "posted": "2026-11-19T17:28:13Z",
    "first_seen": "2026-11-20T18:36:46Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-11T14:34:21Z",
    "niches": [
     "cs"
@@ -2190,7 +3111,7 @@
    ],
    "posted": "2026-11-19T17:27:26Z",
    "first_seen": "2026-10-23T10:42:52Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-12T20:53:12Z",
    "niches": [
     "admin"
@@ -2240,7 +3161,7 @@
    ],
    "posted": "2026-11-19T17:26:47Z",
    "first_seen": "2026-10-19T19:01:20Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-12T18:28:27Z",
    "niches": [
     "copy"
@@ -2290,7 +3211,7 @@
    ],
    "posted": "2026-11-19T17:26:37Z",
    "first_seen": "2026-10-19T19:01:20Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-13T10:03:35Z",
    "niches": [
     "video"
@@ -2334,7 +3255,7 @@
    ],
    "posted": "2026-11-19T17:23:39Z",
    "first_seen": "2026-11-02T11:09:04Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-15T06:43:20Z",
    "niches": [
     "web"
@@ -2384,7 +3305,7 @@
    ],
    "posted": "2026-11-19T17:23:39Z",
    "first_seen": "2026-11-02T11:09:04Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-15T14:02:32Z",
    "niches": [
     "admin"
@@ -2425,7 +3346,7 @@
    ],
    "posted": "2026-11-19T17:23:39Z",
    "first_seen": "2026-11-02T11:09:04Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-14T23:30:07Z",
    "niches": [
     "admin"
@@ -2449,6 +3370,38 @@
    "tags": []
   },
   {
+   "id": "d059eb8e8344",
+   "title": "Pessoa Consultora de Customer Success | Retenção - Renovação",
+   "company": "Carreiras Simples Dental",
+   "url": "https://himalayas.app/companies/carreiras-simples-dental/jobs/pessoa-consultora-de-customer-success-retencao-renovacao",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/carreiras-simples-dental/jobs/pessoa-consultora-de-customer-success-retencao-renovacao",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-19T17:23:24Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2026-12-15T21:32:41Z",
+   "niches": [
+    "cs"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil",
+   "type": "Full Time",
+   "salary": "",
+   "tags": []
+  },
+  {
    "id": "0b334889273e",
    "title": "SDR | $1.5K - $1.7K USD Monthly + commissions | Remote | Engineering & Manufactu",
    "company": "UPROSPECT",
@@ -2466,7 +3419,7 @@
    ],
    "posted": "2026-11-19T17:22:19Z",
    "first_seen": "2026-10-24T10:42:22Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-16T09:16:25Z",
    "niches": [
     "sales"
@@ -2490,6 +3443,41 @@
    "tags": []
   },
   {
+   "id": "1058b2f99d6c",
+   "title": "Appointment Setter / Bilingual Sales Representative (English/Spanish)",
+   "company": "Kore RPO",
+   "url": "https://himalayas.app/companies/kore-rpo/jobs/appointment-setter-bilingual-sales-representative-english-spanish",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/kore-rpo/jobs/appointment-setter-bilingual-sales-representative-english-spanish",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-19T17:19:01Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2026-12-16T06:28:10Z",
+   "niches": [
+    "sales"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Argentina",
+    "Brazil",
+    "Costa Rica",
+    "Mexico"
+   ],
+   "location": "Argentina, Brazil, Costa Rica, Mexico",
+   "type": "Full Time",
+   "salary": "",
+   "tags": []
+  },
+  {
    "id": "e9b0f4e61ded",
    "title": "Compliance Onboarding Analyst",
    "company": "Caliza",
@@ -2507,7 +3495,7 @@
    ],
    "posted": "2026-11-19T17:18:40Z",
    "first_seen": "2026-11-02T11:09:04Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-16T13:20:23Z",
    "niches": [
     "onboarding"
@@ -2554,7 +3542,7 @@
    ],
    "posted": "2026-11-19T17:17:47Z",
    "first_seen": "2026-10-24T10:42:22Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-16T21:31:31Z",
    "niches": [
     "ops"
@@ -2595,7 +3583,7 @@
    ],
    "posted": "2026-11-19T17:16:46Z",
    "first_seen": "2026-11-06T17:29:58Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-04T21:31:27Z",
    "niches": [
     "sales"
@@ -2645,7 +3633,7 @@
    ],
    "posted": "2026-11-19T17:15:46Z",
    "first_seen": "2026-11-05T18:01:40Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-04T08:40:40Z",
    "niches": [
     "sales"
@@ -2727,7 +3715,7 @@
    ],
    "posted": "2026-11-19T17:11:29Z",
    "first_seen": "2026-11-02T11:09:04Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-21T11:02:53Z",
    "niches": [
     "sales"
@@ -2777,7 +3765,7 @@
    ],
    "posted": "2026-11-19T17:10:11Z",
    "first_seen": "2026-11-02T11:09:04Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-21T16:28:20Z",
    "niches": [
     "web"
@@ -2877,7 +3865,7 @@
    ],
    "posted": "2026-11-19T17:10:11Z",
    "first_seen": "2026-11-20T18:36:46Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-22T05:53:31Z",
    "niches": [
     "leadership"
@@ -2927,7 +3915,7 @@
    ],
    "posted": "2026-11-19T17:09:42Z",
    "first_seen": "2026-11-02T11:09:04Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-21T13:32:08Z",
    "niches": [
     "web"
@@ -3027,7 +4015,7 @@
    ],
    "posted": "2026-11-19T17:08:01Z",
    "first_seen": "2026-10-23T10:42:52Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-22T00:14:27Z",
    "niches": [
     "sales"
@@ -3174,6 +4162,70 @@
    "tags": []
   },
   {
+   "id": "a4629116f3b9",
+   "title": "Implementation Consultant",
+   "company": "Pavago",
+   "url": "https://himalayas.app/companies/pavago/jobs/implementation-consultant",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/pavago/jobs/implementation-consultant",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-19T17:05:29Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2026-12-23T13:34:59Z",
+   "niches": [
+    "onboarding"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil",
+   "type": "Full Time",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "f3975abd3f7b",
+   "title": "Analista de Customer Success - B2B",
+   "company": "Paciente 360",
+   "url": "https://himalayas.app/companies/paciente-360/jobs/analista-de-customer-success-b2b-614153674",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/paciente-360/jobs/analista-de-customer-success-b2b-614153674",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-19T17:05:12Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2026-12-24T00:28:33Z",
+   "niches": [
+    "cs"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil",
+   "type": "Full Time",
+   "salary": "",
+   "tags": []
+  },
+  {
    "id": "71c9a2b10948",
    "title": "Sales Development Representative | LATAM Only | 81184",
    "company": "Remote Talent LATAM",
@@ -3291,7 +4343,7 @@
    ],
    "posted": "2026-11-19T17:04:47Z",
    "first_seen": "2026-11-02T11:09:04Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-23T09:06:23Z",
    "niches": [
     "copy"
@@ -3341,7 +4393,7 @@
    ],
    "posted": "2026-11-19T17:04:47Z",
    "first_seen": "2026-11-02T11:09:04Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-23T23:47:16Z",
    "niches": [
     "video"
@@ -3497,6 +4549,39 @@
    "tags": []
   },
   {
+   "id": "fc7236f4c8e4",
+   "title": "Senior PHP / WordPress Backend & Automation Developer",
+   "company": "Freelance Latin America",
+   "url": "https://himalayas.app/companies/freelance-latin-america/jobs/senior-php-wordpress-backend-automation-developer",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/freelance-latin-america/jobs/senior-php-wordpress-backend-automation-developer",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-19T17:03:08Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2026-12-25T05:59:54Z",
+   "niches": [
+    "web",
+    "ai"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil",
+   "type": "Full Time",
+   "salary": "",
+   "tags": []
+  },
+  {
    "id": "3a3d59388921",
    "title": "Ad Operations Specialist (Tagging & Trafficking) | 100% Remote | LATAM",
    "company": "Prometeo Talent",
@@ -3514,7 +4599,7 @@
    ],
    "posted": "2026-11-19T17:02:57Z",
    "first_seen": "2026-10-28T10:56:01Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-25T15:30:07Z",
    "niches": [
     "ops"
@@ -3564,7 +4649,7 @@
    ],
    "posted": "2026-11-19T17:02:23Z",
    "first_seen": "2026-10-28T10:56:01Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-27T08:25:45Z",
    "niches": [
     "web"
@@ -3664,7 +4749,7 @@
    ],
    "posted": "2026-11-19T17:02:23Z",
    "first_seen": "2026-10-30T10:54:48Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-28T04:19:27Z",
    "niches": [
     "video"
@@ -3714,7 +4799,7 @@
    ],
    "posted": "2026-11-19T17:02:23Z",
    "first_seen": "2026-11-02T11:09:04Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-29T07:00:10Z",
    "niches": [
     "admin"
@@ -3751,7 +4836,7 @@
    ],
    "posted": "2026-11-19T17:02:23Z",
    "first_seen": "2026-11-02T11:09:04Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-28T05:23:07Z",
    "niches": [
     "admin"
@@ -3814,6 +4899,44 @@
    "tags": []
   },
   {
+   "id": "c17693650a19",
+   "title": "General Virtual Assistant",
+   "company": "Hyre",
+   "url": "https://himalayas.app/companies/hyre/jobs/general-virtual-assistant",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/hyre/jobs/general-virtual-assistant",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-19T17:02:23Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2026-12-26T16:31:33Z",
+   "niches": [
+    "admin"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Argentina",
+    "Brazil",
+    "Colombia",
+    "Guatemala",
+    "Mexico",
+    "Peru",
+    "Venezuela"
+   ],
+   "location": "Argentina, Brazil, Cameroon, Colombia, Guatemala, India, Kenya, Mexico, Pakistan, Peru, Ph",
+   "type": "Full Time",
+   "salary": "",
+   "tags": []
+  },
+  {
    "id": "f43dd2da5fe3",
    "title": "Outbound SDR",
    "company": "HireBoost",
@@ -3864,6 +4987,38 @@
    "tags": []
   },
   {
+   "id": "db5d03354faf",
+   "title": "Customer Success Manager - SMB",
+   "company": "Fours",
+   "url": "https://himalayas.app/companies/fours/jobs/customer-success-manager-smb-1624790735",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/fours/jobs/customer-success-manager-smb-1624790735",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-19T17:01:51Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2026-12-29T02:35:30Z",
+   "niches": [
+    "cs"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil",
+   "type": "Full Time",
+   "salary": "",
+   "tags": []
+  },
+  {
    "id": "e7297412ec6e",
    "title": "Animator / Motion Graphics Designer",
    "company": "Pavago",
@@ -3894,6 +5049,38 @@
     "Costa Rica"
    ],
    "location": "Argentina, Brazil, Colombia, Costa Rica",
+   "type": "Full Time",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "78b04611775c",
+   "title": "Inside Sales Representative - Remote",
+   "company": "Pavago",
+   "url": "https://himalayas.app/companies/pavago/jobs/inside-sales-representative-remote-2699382286",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/pavago/jobs/inside-sales-representative-remote-2699382286",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-19T17:01:17Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2026-12-29T12:09:49Z",
+   "niches": [
+    "sales"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil",
    "type": "Full Time",
    "salary": "",
    "tags": []
@@ -3966,7 +5153,7 @@
    ],
    "posted": "2026-11-19T17:00:39Z",
    "first_seen": "2026-11-02T11:09:04Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-30T16:37:54Z",
    "niches": [
     "admin"
@@ -4016,7 +5203,7 @@
    ],
    "posted": "2026-11-19T17:00:02Z",
    "first_seen": "2026-11-02T11:09:04Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-31T05:06:28Z",
    "niches": [
     "admin"
@@ -4046,6 +5233,38 @@
    "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Boliv",
    "type": "Full Time",
    "salary": "USD 1k-1.7k / month",
+   "tags": []
+  },
+  {
+   "id": "5c180bd811e9",
+   "title": "Remote Executive Assistant - Proposals & Contracts Coordinator (Business Ops)",
+   "company": "FreedUp",
+   "url": "https://himalayas.app/companies/freedup/jobs/remote-executive-assistant-proposals-contracts-coordinator-business-ops",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/freedup/jobs/remote-executive-assistant-proposals-contracts-coordinator-business-ops",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-19T17:00:02Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2026-12-31T08:02:58Z",
+   "niches": [
+    "admin"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil",
+   "type": "Full Time",
+   "salary": "",
    "tags": []
   },
   {
@@ -4116,7 +5335,7 @@
    ],
    "posted": "2026-11-19T16:59:56Z",
    "first_seen": "2026-11-02T11:09:04Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-30T16:58:02Z",
    "niches": [
     "onboarding"
@@ -4206,7 +5425,7 @@
    ],
    "posted": "2026-11-19T16:59:50Z",
    "first_seen": "2026-11-01T10:49:14Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-31T04:33:47Z",
    "niches": [
     "sales"
@@ -4256,7 +5475,7 @@
    ],
    "posted": "2026-11-19T16:59:50Z",
    "first_seen": "2026-11-02T11:09:04Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-31T06:50:13Z",
    "niches": [
     "web"
@@ -4321,6 +5540,102 @@
    "tags": []
   },
   {
+   "id": "90ac53f19cd9",
+   "title": "Inside Sales Representative - German Speaking",
+   "company": "TLC Worldwide",
+   "url": "https://himalayas.app/companies/tlc-worldwide/jobs/inside-sales-representative-german-speaking",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/tlc-worldwide/jobs/inside-sales-representative-german-speaking",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-19T16:59:50Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2026-12-31T03:25:14Z",
+   "niches": [
+    "sales"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil",
+   "type": "Full Time",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "c31e81371226",
+   "title": "Analista Comercial SDR | Outbound (HomeOffice)",
+   "company": "Somos BHS 💚",
+   "url": "https://himalayas.app/companies/somos-bhs/jobs/analista-comercial-sdr-outbound-homeoffice",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/somos-bhs/jobs/analista-comercial-sdr-outbound-homeoffice",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-19T16:59:50Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2026-12-31T11:58:31Z",
+   "niches": [
+    "sales"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil",
+   "type": "Full Time",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "d7e3cd9e7f87",
+   "title": "Remote Sales Development Representative - German Speaker",
+   "company": "Huzzle",
+   "url": "https://himalayas.app/companies/huzzle/jobs/remote-sales-development-representative-german-speaker",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/huzzle/jobs/remote-sales-development-representative-german-speaker",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-19T16:59:50Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2026-12-31T05:04:36Z",
+   "niches": [
+    "sales"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil",
+   "type": "Full Time",
+   "salary": "",
+   "tags": []
+  },
+  {
    "id": "ab71e0756b2a",
    "title": "Assistant Video Editor",
    "company": "HIGHSCALE",
@@ -4370,7 +5685,7 @@
    ],
    "posted": "2026-11-19T16:59:37Z",
    "first_seen": "2026-11-02T11:09:04Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-30T23:31:53Z",
    "niches": [
     "video"
@@ -4398,6 +5713,38 @@
    ],
    "location": "Argentina, Bolivia, Brazil, Chile, Colombia, Costa Rica, Cuba, Ecuador, El Salvador, Guate",
    "type": "Full Time",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "1f3e8d50df2e",
+   "title": "Freelancer Video Editor - Brazil Portuguese Content",
+   "company": "PocketFM",
+   "url": "https://himalayas.app/companies/pocketfm/jobs/freelancer-video-editor-brazil-portuguese-content",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/pocketfm/jobs/freelancer-video-editor-brazil-portuguese-content",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-19T16:59:28Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2026-12-31T11:39:15Z",
+   "niches": [
+    "video"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil",
+   "type": "Contractor",
    "salary": "",
    "tags": []
   },
@@ -4558,6 +5905,70 @@
    "tags": []
   },
   {
+   "id": "3876dae5b17f",
+   "title": "Business development representative - AI SaaS",
+   "company": "Huzzle",
+   "url": "https://himalayas.app/companies/huzzle/jobs/business-development-representative-ai-saas",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/huzzle/jobs/business-development-representative-ai-saas",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-19T16:53:53Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2027-01-05T03:19:27Z",
+   "niches": [
+    "sales"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil",
+   "type": "Full Time",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "7088231eb735",
+   "title": "Sales Development representative - Wedding Photography & Videography",
+   "company": "Huzzle",
+   "url": "https://himalayas.app/companies/huzzle/jobs/sales-development-representative-wedding-photography-videography",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/huzzle/jobs/sales-development-representative-wedding-photography-videography",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-19T16:53:53Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2027-01-04T23:42:32Z",
+   "niches": [
+    "sales"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil",
+   "type": "Contractor",
+   "salary": "",
+   "tags": []
+  },
+  {
    "id": "6e972e68dba5",
    "title": "Executive Assistant (Job ID: CORRIC1EA)",
    "company": "InsideOutVAS",
@@ -4575,7 +5986,7 @@
    ],
    "posted": "2026-11-19T16:53:44Z",
    "first_seen": "2026-11-06T17:29:58Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-05T07:33:52Z",
    "niches": [
     "admin"
@@ -4793,6 +6204,38 @@
    "tags": []
   },
   {
+   "id": "4923329318c4",
+   "title": "Pessoa Analista de SDR Pleno",
+   "company": "Carreiras Simples Dental",
+   "url": "https://himalayas.app/companies/carreiras-simples-dental/jobs/pessoa-analista-de-sdr-pleno-4879097788",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/carreiras-simples-dental/jobs/pessoa-analista-de-sdr-pleno-4879097788",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-19T16:52:52Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2027-01-05T10:28:06Z",
+   "niches": [
+    "sales"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil",
+   "type": "Full Time",
+   "salary": "",
+   "tags": []
+  },
+  {
    "id": "843b212fcd3c",
    "title": "Sales Development Representative (Outbound SDR)",
    "company": "Adaptive Teams",
@@ -4810,7 +6253,7 @@
    ],
    "posted": "2026-11-19T16:52:41Z",
    "first_seen": "2026-11-07T16:26:54Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-05T20:42:56Z",
    "niches": [
     "sales"
@@ -4860,7 +6303,7 @@
    ],
    "posted": "2026-11-19T16:52:33Z",
    "first_seen": "2026-11-07T16:26:54Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-06T06:58:23Z",
    "niches": [
     "leadership"
@@ -4942,7 +6385,7 @@
    ],
    "posted": "2026-11-19T16:52:19Z",
    "first_seen": "2026-11-07T16:26:54Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-05T22:22:23Z",
    "niches": [
     "video"
@@ -5086,7 +6529,7 @@
    ],
    "posted": "2026-11-19T16:51:40Z",
    "first_seen": "2026-11-09T20:44:13Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-07T02:10:27Z",
    "niches": [
     "admin"
@@ -5119,6 +6562,70 @@
    "tags": []
   },
   {
+   "id": "d041ae16ed66",
+   "title": "Growth Marketing Manager",
+   "company": "Pavago",
+   "url": "https://himalayas.app/companies/pavago/jobs/growth-marketing-manager-2959380078",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/pavago/jobs/growth-marketing-manager-2959380078",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-19T16:51:40Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2027-01-07T01:44:35Z",
+   "niches": [
+    "marketing"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil",
+   "type": "Full Time",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "5186d2a4b35c",
+   "title": "Analista de Customer Success (Vaga afirmativa para Pessoa com Deficiência - PCD)",
+   "company": "Clicksign",
+   "url": "https://himalayas.app/companies/clicksign/jobs/analista-de-customer-success-vaga-afirmativa-para-pessoa-com-deficiencia-pcd",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/clicksign/jobs/analista-de-customer-success-vaga-afirmativa-para-pessoa-com-deficiencia-pcd",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-19T16:51:40Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2027-01-08T00:35:25Z",
+   "niches": [
+    "cs"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil",
+   "type": "Full Time",
+   "salary": "",
+   "tags": []
+  },
+  {
    "id": "6b6fb02b1bd9",
    "title": "Remote Chief of Staff",
    "company": "Pearl Talent",
@@ -5136,7 +6643,7 @@
    ],
    "posted": "2026-11-19T16:51:16Z",
    "first_seen": "2026-11-09T20:44:13Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-07T23:52:02Z",
    "niches": [
     "ops"
@@ -5186,7 +6693,7 @@
    ],
    "posted": "2026-11-19T16:51:16Z",
    "first_seen": "2026-11-09T20:44:13Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-07T09:43:20Z",
    "niches": [
     "admin"
@@ -5219,6 +6726,38 @@
    "tags": []
   },
   {
+   "id": "20b2f09fb7e2",
+   "title": "Estágio Pré-vendas (SDR)",
+   "company": "+Humanos",
+   "url": "https://himalayas.app/companies/humanos/jobs/estagio-pre-vendas-sdr",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/humanos/jobs/estagio-pre-vendas-sdr",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-19T16:50:58Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2027-01-07T20:51:43Z",
+   "niches": [
+    "sales"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil",
+   "type": "Intern",
+   "salary": "",
+   "tags": []
+  },
+  {
    "id": "120c171ee3d0",
    "title": "Clinician Onboarding Specialist (BBS938)",
    "company": "Hire Overseas",
@@ -5236,7 +6775,7 @@
    ],
    "posted": "2026-11-19T16:50:47Z",
    "first_seen": "2026-11-09T20:44:13Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-08T02:43:10Z",
    "niches": [
     "onboarding"
@@ -5286,7 +6825,7 @@
    ],
    "posted": "2026-11-19T16:50:47Z",
    "first_seen": "2026-11-09T20:44:13Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-07T23:30:47Z",
    "niches": [
     "ops"
@@ -5386,7 +6925,7 @@
    ],
    "posted": "2026-11-19T16:50:47Z",
    "first_seen": "2026-11-09T20:44:13Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-07T18:05:06Z",
    "niches": [
     "onboarding"
@@ -5536,7 +7075,7 @@
    ],
    "posted": "2026-11-19T16:50:47Z",
    "first_seen": "2026-11-09T20:44:13Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-08T07:35:20Z",
    "niches": [
     "ops",
@@ -5587,7 +7126,7 @@
    ],
    "posted": "2026-11-19T16:50:47Z",
    "first_seen": "2026-11-09T20:44:13Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-08T00:59:12Z",
    "niches": [
     "sales"
@@ -5637,7 +7176,7 @@
    ],
    "posted": "2026-11-19T16:50:47Z",
    "first_seen": "2026-11-09T20:44:13Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-08T00:44:55Z",
    "niches": [
     "admin"
@@ -5687,7 +7226,7 @@
    ],
    "posted": "2026-11-19T16:50:47Z",
    "first_seen": "2026-11-09T20:44:13Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-07T16:07:02Z",
    "niches": [
     "admin"
@@ -5737,7 +7276,7 @@
    ],
    "posted": "2026-11-19T16:50:47Z",
    "first_seen": "2026-11-09T20:44:13Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-07T13:05:32Z",
    "niches": [
     "sales"
@@ -5787,7 +7326,7 @@
    ],
    "posted": "2026-11-19T16:50:47Z",
    "first_seen": "2026-11-09T20:44:13Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-07T11:07:22Z",
    "niches": [
     "admin"
@@ -5869,7 +7408,7 @@
    ],
    "posted": "2026-11-19T16:49:04Z",
    "first_seen": "2026-10-21T16:49:48Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-30T16:27:24Z",
    "niches": [
     "sales"
@@ -5919,7 +7458,7 @@
    ],
    "posted": "2026-11-19T16:49:04Z",
    "first_seen": "2026-10-21T16:49:48Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-30T16:27:49Z",
    "niches": [
     "sales"
@@ -6019,7 +7558,7 @@
    ],
    "posted": "2026-11-19T16:48:56Z",
    "first_seen": "2026-11-20T18:36:46Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-18T16:48:56Z",
    "niches": [
     "admin"
@@ -6069,7 +7608,7 @@
    ],
    "posted": "2026-11-19T16:48:53Z",
    "first_seen": "2026-11-12T18:19:42Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-11T06:33:58Z",
    "niches": [
     "ops"
@@ -6119,7 +7658,7 @@
    ],
    "posted": "2026-11-19T16:48:53Z",
    "first_seen": "2026-11-12T18:19:42Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-10T22:50:04Z",
    "niches": [
     "admin"
@@ -6169,7 +7708,7 @@
    ],
    "posted": "2026-11-19T16:48:53Z",
    "first_seen": "2026-11-12T18:19:42Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-10T19:34:55Z",
    "niches": [
     "sales"
@@ -6219,7 +7758,7 @@
    ],
    "posted": "2026-11-19T16:48:02Z",
    "first_seen": "2026-11-12T18:19:42Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-10T18:24:49Z",
    "niches": [
     "sales"
@@ -6269,7 +7808,7 @@
    ],
    "posted": "2026-11-19T16:47:47Z",
    "first_seen": "2026-11-15T17:11:41Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-11T12:28:43Z",
    "niches": [
     "admin"
@@ -6319,7 +7858,7 @@
    ],
    "posted": "2026-11-19T16:47:28Z",
    "first_seen": "2026-11-02T11:09:04Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-10T20:29:15Z",
    "niches": [
     "onboarding"
@@ -6478,7 +8017,7 @@
    ],
    "posted": "2026-11-19T16:47:02Z",
    "first_seen": "2026-11-20T18:36:46Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-11T16:09:43Z",
    "niches": [
     "leadership"
@@ -6506,6 +8045,38 @@
    ],
    "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bolivia, Bonai",
    "type": "Full Time",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "65b687f0e0da",
+   "title": "SME Task Creator – Product Manager, Business Operations, Project/PMO & Managers",
+   "company": "TransPerfect",
+   "url": "https://himalayas.app/companies/transperfect/jobs/sme-task-creator-product-manager-business-operations-project-pmo-managers-3074649790",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/transperfect/jobs/sme-task-creator-product-manager-business-operations-project-pmo-managers-3074649790",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-19T16:47:02Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2027-01-11T09:16:09Z",
+   "niches": [
+    "ops"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil",
+   "type": "Contractor",
    "salary": "",
    "tags": []
   },
@@ -6560,7 +8131,7 @@
    ],
    "posted": "2026-11-19T16:45:21Z",
    "first_seen": "2026-11-12T18:19:42Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-11T16:51:36Z",
    "niches": [
     "sales"
@@ -6593,6 +8164,70 @@
    "tags": []
   },
   {
+   "id": "23fa01b4cdf0",
+   "title": "Digital Customer Success Manager",
+   "company": "Atlas Governance",
+   "url": "https://himalayas.app/companies/atlas-governance/jobs/digital-customer-success-manager",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/atlas-governance/jobs/digital-customer-success-manager",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-19T16:45:21Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2027-01-12T01:30:03Z",
+   "niches": [
+    "cs"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil",
+   "type": "Full Time",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "7b5a18e9165e",
+   "title": "Pessoa Analista de Customer Success Pl (Remoto) - 2399",
+   "company": "Starian",
+   "url": "https://himalayas.app/companies/starian/jobs/pessoa-analista-de-customer-success-pl-remoto-2399",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/starian/jobs/pessoa-analista-de-customer-success-pl-remoto-2399",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-19T16:45:21Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2027-01-11T08:39:23Z",
+   "niches": [
+    "cs"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil",
+   "type": "Full Time",
+   "salary": "",
+   "tags": []
+  },
+  {
    "id": "a9489ba9371d",
    "title": "Sales Development Representative (SDR/BDR)",
    "company": "CloudSpot GmbH",
@@ -6610,7 +8245,7 @@
    ],
    "posted": "2026-11-19T16:44:03Z",
    "first_seen": "2026-11-12T18:19:42Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-11T14:12:30Z",
    "niches": [
     "sales"
@@ -6681,7 +8316,7 @@
    ],
    "posted": "2026-11-19T16:43:10Z",
    "first_seen": "2026-11-13T17:45:53Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-12T17:14:09Z",
    "niches": [
     "sales"
@@ -6731,7 +8366,7 @@
    ],
    "posted": "2026-11-19T16:43:10Z",
    "first_seen": "2026-11-14T16:36:53Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-12T20:55:41Z",
    "niches": [
     "cs"
@@ -6781,7 +8416,7 @@
    ],
    "posted": "2026-11-19T16:43:10Z",
    "first_seen": "2026-11-16T20:29:33Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-13T08:22:21Z",
    "niches": [
     "ops"
@@ -6838,6 +8473,38 @@
    "tags": []
   },
   {
+   "id": "9007c8e275f9",
+   "title": "[Job - 32599] Senior CMS Developer (Adobe Experience Platform), Brazil",
+   "company": "CI&T",
+   "url": "https://himalayas.app/companies/ci-t/jobs/job-32599-senior-cms-developer-adobe-experience-platform-brazil",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/ci-t/jobs/job-32599-senior-cms-developer-adobe-experience-platform-brazil",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-19T16:43:03Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2027-01-12T14:38:07Z",
+   "niches": [
+    "web"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil",
+   "type": "Full Time",
+   "salary": "",
+   "tags": []
+  },
+  {
    "id": "839417e65484",
    "title": "Operations Lead | Uplift",
    "company": "Boosta",
@@ -6855,7 +8522,7 @@
    ],
    "posted": "2026-11-19T16:42:41Z",
    "first_seen": "2026-11-14T16:36:53Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-13T04:50:08Z",
    "niches": [
     "ops"
@@ -6885,7 +8552,7 @@
    ],
    "posted": "2026-11-19T16:42:34Z",
    "first_seen": "2026-11-14T16:36:53Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-13T06:00:07Z",
    "niches": [
     "video"
@@ -6935,7 +8602,7 @@
    ],
    "posted": "2026-11-19T16:42:34Z",
    "first_seen": "2026-11-17T19:11:22Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-13T10:22:53Z",
    "niches": [
     "marketing"
@@ -6965,6 +8632,70 @@
    "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Boliv",
    "type": "Contractor",
    "salary": "USD 1k-1.3k / week",
+   "tags": []
+  },
+  {
+   "id": "3c0076a93096",
+   "title": "Senior Video Editing Manager",
+   "company": "RYZE Superfoods",
+   "url": "https://himalayas.app/companies/ryze-superfoods/jobs/senior-video-editing-manager",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/ryze-superfoods/jobs/senior-video-editing-manager",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-19T16:42:16Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2027-01-13T03:25:05Z",
+   "niches": [
+    "video"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Austria, Brazil, Bulgaria, Georgia, Pakistan, Philippines, Serbia",
+   "type": "Full Time",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "9d6323977b96",
+   "title": "\"Frankenstein\" Video Editor",
+   "company": "RYZE Superfoods",
+   "url": "https://himalayas.app/companies/ryze-superfoods/jobs/frankenstein-video-editor",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/ryze-superfoods/jobs/frankenstein-video-editor",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-19T16:42:16Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2027-01-13T03:20:52Z",
+   "niches": [
+    "video"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil, Georgia, Pakistan, Serbia, Ukraine",
+   "type": "Full Time",
+   "salary": "",
    "tags": []
   },
   {
@@ -7025,7 +8756,7 @@
    ],
    "posted": "2026-11-19T16:42:00Z",
    "first_seen": "2026-11-14T16:36:53Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-13T08:29:02Z",
    "niches": [
     "cs"
@@ -7075,7 +8806,7 @@
    ],
    "posted": "2026-11-19T16:42:00Z",
    "first_seen": "2026-11-15T17:11:41Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-13T00:25:09Z",
    "niches": [
     "sales"
@@ -7146,6 +8877,166 @@
    "tags": []
   },
   {
+   "id": "f9fa1cd86b41",
+   "title": "Head of Customer Success",
+   "company": "Atlas Governance",
+   "url": "https://himalayas.app/companies/atlas-governance/jobs/head-of-customer-success",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/atlas-governance/jobs/head-of-customer-success",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-19T16:42:00Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2027-01-13T05:49:46Z",
+   "niches": [
+    "cs"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil",
+   "type": "Contractor",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "5bdb2e1fc1bb",
+   "title": "Customer Success Manager Sênior - Grandes Contas B2B",
+   "company": "Caju",
+   "url": "https://himalayas.app/companies/caju/jobs/customer-success-manager-senior-grandes-contas-b2b",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/caju/jobs/customer-success-manager-senior-grandes-contas-b2b",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-19T16:42:00Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2027-01-13T18:56:03Z",
+   "niches": [
+    "cs"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil",
+   "type": "Full Time",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "44f1521f60fa",
+   "title": "Analista de Customer Success — Espanhol Fluente (LATAM)",
+   "company": "Trakto",
+   "url": "https://himalayas.app/companies/trakto/jobs/analista-de-customer-success-espanhol-fluente-latam",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/trakto/jobs/analista-de-customer-success-espanhol-fluente-latam",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-19T16:42:00Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2027-01-13T16:35:01Z",
+   "niches": [
+    "cs"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil",
+   "type": "Full Time",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "63a4859271f5",
+   "title": "Estágio em Onboarding - Sucesso do Cliente (Remoto)",
+   "company": "VExpenses",
+   "url": "https://himalayas.app/companies/vexpenses/jobs/estagio-em-onboarding-sucesso-do-cliente-remoto-2347972562",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/vexpenses/jobs/estagio-em-onboarding-sucesso-do-cliente-remoto-2347972562",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-19T16:42:00Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2027-01-13T11:54:56Z",
+   "niches": [
+    "onboarding"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil",
+   "type": "Intern",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "efcf86217834",
+   "title": "Estagiário de Customer Success",
+   "company": "Construmarket",
+   "url": "https://himalayas.app/companies/construmarket/jobs/estagiario-de-customer-success",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/construmarket/jobs/estagiario-de-customer-success",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-19T16:42:00Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2027-01-13T03:20:51Z",
+   "niches": [
+    "cs"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil",
+   "type": "Intern",
+   "salary": "",
+   "tags": []
+  },
+  {
    "id": "da95b4ff15bf",
    "title": "Finnish speaking SDR - (Fully remote)",
    "company": "Brightvision",
@@ -7163,7 +9054,7 @@
    ],
    "posted": "2026-11-19T16:41:45Z",
    "first_seen": "2026-11-16T20:29:33Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-15T00:29:02Z",
    "niches": [
     "sales"
@@ -7193,7 +9084,7 @@
    ],
    "posted": "2026-11-19T16:41:45Z",
    "first_seen": "2026-11-16T20:29:33Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-15T00:22:00Z",
    "niches": [
     "sales"
@@ -7226,6 +9117,38 @@
    "tags": []
   },
   {
+   "id": "e1036ee5ad11",
+   "title": "Customer Success Manager- Brazil",
+   "company": "Loadsmart",
+   "url": "https://himalayas.app/companies/loadsmart/jobs/customer-success-manager-brazil",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/loadsmart/jobs/customer-success-manager-brazil",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-19T16:41:45Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2027-01-14T23:13:54Z",
+   "niches": [
+    "cs"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil",
+   "type": "Contractor",
+   "salary": "",
+   "tags": []
+  },
+  {
    "id": "c7928f74cd7a",
    "title": "Video Editor (Short-form social, paid ads, UGC) - LATAM",
    "company": "LumiMeds",
@@ -7243,7 +9166,7 @@
    ],
    "posted": "2026-11-19T16:41:33Z",
    "first_seen": "2026-11-16T20:29:33Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-14T22:28:46Z",
    "niches": [
     "video"
@@ -7276,6 +9199,38 @@
    "tags": []
   },
   {
+   "id": "c6be6c4b2ede",
+   "title": "Senior iOS Automation Engineer, Quality Engineering",
+   "company": "Airbnb",
+   "url": "https://himalayas.app/companies/airbnb/jobs/senior-ios-automation-engineer-quality-engineering",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/airbnb/jobs/senior-ios-automation-engineer-quality-engineering",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-19T16:41:33Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2027-01-15T02:27:32Z",
+   "niches": [
+    "ai"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil",
+   "type": "Full Time",
+   "salary": "BRL 24k-30k / year",
+   "tags": []
+  },
+  {
    "id": "fb794bb38717",
    "title": "Executive Assistant (Personal and Business) (BBS921)",
    "company": "Hire Overseas",
@@ -7293,7 +9248,7 @@
    ],
    "posted": "2026-11-19T16:41:13Z",
    "first_seen": "2026-11-16T20:29:33Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-15T09:31:55Z",
    "niches": [
     "admin"
@@ -7326,6 +9281,38 @@
    "tags": []
   },
   {
+   "id": "57894663a265",
+   "title": "CRM & Sales Operations Manager",
+   "company": "Crystalia Glass",
+   "url": "https://himalayas.app/companies/crystalia-glass/jobs/crm-sales-operations-manager",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/crystalia-glass/jobs/crm-sales-operations-manager",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-19T16:41:13Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2027-01-14T17:44:20Z",
+   "niches": [
+    "ops"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil",
+   "type": "Contractor",
+   "salary": "",
+   "tags": []
+  },
+  {
    "id": "aad881fcce5e",
    "title": "E-Commerce Operations Manager | LATAM",
    "company": "HireHawk",
@@ -7343,7 +9330,7 @@
    ],
    "posted": "2026-11-19T16:40:48Z",
    "first_seen": "2026-11-16T20:29:33Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-14T22:13:05Z",
    "niches": [
     "ops"
@@ -7393,7 +9380,7 @@
    ],
    "posted": "2026-11-19T16:40:48Z",
    "first_seen": "2026-11-17T19:11:22Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-15T13:14:22Z",
    "niches": [
     "admin"
@@ -7426,6 +9413,70 @@
    "tags": []
   },
   {
+   "id": "5ad7bc5e30ba",
+   "title": "DevOps Automation Specialist",
+   "company": "Partner One Capital",
+   "url": "https://himalayas.app/companies/partner-one-capital/jobs/devops-automation-specialist-8418038009",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/partner-one-capital/jobs/devops-automation-specialist-8418038009",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-19T16:40:48Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2027-01-14T23:52:37Z",
+   "niches": [
+    "ai"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil",
+   "type": "Contractor",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "ea6dd4b62a0c",
+   "title": "Digital Marketing Manager",
+   "company": "Pavago",
+   "url": "https://himalayas.app/companies/pavago/jobs/digital-marketing-manager-7428352288",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/pavago/jobs/digital-marketing-manager-7428352288",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-19T16:40:48Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2027-01-15T06:30:23Z",
+   "niches": [
+    "marketing"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil",
+   "type": "Full Time",
+   "salary": "",
+   "tags": []
+  },
+  {
    "id": "9510fb3ee1a6",
    "title": "Bilingual Virtual Assistant",
    "company": "HireBoost",
@@ -7443,7 +9494,7 @@
    ],
    "posted": "2026-11-19T16:40:38Z",
    "first_seen": "2026-11-17T19:11:22Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-15T11:19:47Z",
    "niches": [
     "admin"
@@ -7473,6 +9524,38 @@
    "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Boliv",
    "type": "Full Time",
    "salary": "USD 1.5k-2k / month",
+   "tags": []
+  },
+  {
+   "id": "e4203c52f20d",
+   "title": "Analista de Customer Success Pleno (Foco em Expansão)",
+   "company": "Clicksign",
+   "url": "https://himalayas.app/companies/clicksign/jobs/analista-de-customer-success-pleno-foco-em-expansao",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/clicksign/jobs/analista-de-customer-success-pleno-foco-em-expansao",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-19T16:40:38Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2027-01-15T05:23:05Z",
+   "niches": [
+    "cs"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil",
+   "type": "Full Time",
+   "salary": "",
    "tags": []
   },
   {
@@ -7525,7 +9608,7 @@
    ],
    "posted": "2026-11-19T16:40:17Z",
    "first_seen": "2026-11-17T19:11:22Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-16T10:29:55Z",
    "niches": [
     "cs"
@@ -7607,7 +9690,7 @@
    ],
    "posted": "2026-11-19T16:39:52Z",
    "first_seen": "2026-11-18T18:51:52Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-16T23:12:48Z",
    "niches": [
     "cs"
@@ -7637,7 +9720,7 @@
    ],
    "posted": "2026-11-19T16:39:52Z",
    "first_seen": "2026-11-20T18:36:46Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-16T23:28:31Z",
    "niches": [
     "admin"
@@ -7687,7 +9770,7 @@
    ],
    "posted": "2026-11-19T16:39:52Z",
    "first_seen": "2026-11-20T18:36:46Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-16T21:32:37Z",
    "niches": [
     "admin"
@@ -7717,6 +9800,70 @@
    "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Boliv",
    "type": "Contractor",
    "salary": "USD 1k-1.3k / month",
+   "tags": []
+  },
+  {
+   "id": "ba90ff8ae89c",
+   "title": "SDR / Analista de Pré-vendas",
+   "company": "Next Fit",
+   "url": "https://himalayas.app/companies/next-fit/jobs/sdr-analista-de-pre-vendas-9288147167",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/next-fit/jobs/sdr-analista-de-pre-vendas-9288147167",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-19T16:39:36Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2027-01-17T10:35:25Z",
+   "niches": [
+    "sales"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil",
+   "type": "Full Time",
+   "salary": "BRL 2.08k-4.08k / month",
+   "tags": []
+  },
+  {
+   "id": "a8140815413c",
+   "title": "Senior Digital Customer Success Manager, Email Marketing",
+   "company": "Docusign",
+   "url": "https://himalayas.app/companies/docusign/jobs/senior-digital-customer-success-manager-email-marketing",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/docusign/jobs/senior-digital-customer-success-manager-email-marketing",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-19T16:39:06Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2027-01-17T09:01:26Z",
+   "niches": [
+    "cs"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil",
+   "type": "Full Time",
+   "salary": "",
    "tags": []
   },
   {
@@ -7777,7 +9924,7 @@
    ],
    "posted": "2026-11-19T16:39:00Z",
    "first_seen": "2026-11-20T18:36:46Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-17T16:30:20Z",
    "niches": [
     "admin"
@@ -7826,7 +9973,7 @@
    ],
    "posted": "2026-11-19T16:39:00Z",
    "first_seen": "2026-11-20T18:36:46Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-18T06:27:25Z",
    "niches": [
     "marketing"
@@ -7896,7 +10043,7 @@
    ],
    "posted": "2026-11-19T16:38:41Z",
    "first_seen": "2026-11-19T18:59:01Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-18T13:09:25Z",
    "niches": [
     "cs"
@@ -7946,7 +10093,7 @@
    ],
    "posted": "2026-11-19T15:41:02Z",
    "first_seen": "2026-11-19T18:59:01Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": null,
    "niches": [
     "ops"
@@ -8072,6 +10219,38 @@
    "tags": []
   },
   {
+   "id": "0cae9bc0d1f8",
+   "title": "Video Editor - SolarBalls",
+   "company": "Telos Media",
+   "url": "https://himalayas.app/companies/telos-media/jobs/video-editor-solarballs",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/telos-media/jobs/video-editor-solarballs",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-19T04:27:36Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2027-01-18T01:38:24Z",
+   "niches": [
+    "video"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil",
+   "type": "Contractor",
+   "salary": "",
+   "tags": []
+  },
+  {
    "id": "eb13ce7eaa1b",
    "title": "Sales & Marketing Operations Specialist - Brazil",
    "company": "Brafton",
@@ -8089,7 +10268,7 @@
    ],
    "posted": "2026-11-19T03:00:17Z",
    "first_seen": "2026-11-19T18:59:01Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": null,
    "niches": [
     "ops"
@@ -8123,7 +10302,7 @@
    ],
    "posted": "2026-11-19T00:00:36Z",
    "first_seen": "2026-11-20T18:36:46Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-19T00:00:29Z",
    "niches": [
     "sales"
@@ -8133,36 +10312,6 @@
    "location": "Worldwide",
    "type": "Contractor",
    "salary": "USD 1k / month",
-   "tags": []
-  },
-  {
-   "id": "ef2b815c7553",
-   "title": "SaaS Implementation & Client Onboarding Specialist",
-   "company": "VAme Ltd",
-   "url": "https://himalayas.app/companies/vame-ltd/jobs/saas-implementation-client-onboarding-specialist",
-   "source": "Himalayas",
-   "source_type": "board",
-   "src_key": null,
-   "verification": "feed",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/vame-ltd/jobs/saas-implementation-client-onboarding-specialist",
-     "type": "board"
-    }
-   ],
-   "posted": "2026-11-18T20:46:52Z",
-   "first_seen": "2026-11-19T18:59:01Z",
-   "last_seen": "2026-11-20T18:36:46Z",
-   "expires": "2026-12-18T05:50:07Z",
-   "niches": [
-    "onboarding"
-   ],
-   "scope": "worldwide",
-   "countries": [],
-   "location": "Worldwide",
-   "type": "Full Time",
-   "salary": "",
    "tags": []
   },
   {
@@ -8183,7 +10332,7 @@
    ],
    "posted": "2026-11-18T19:44:34Z",
    "first_seen": "2026-11-19T18:59:01Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": null,
    "niches": [
     "ops"
@@ -8217,7 +10366,7 @@
    ],
    "posted": "2026-11-18T19:44:28Z",
    "first_seen": "2026-11-19T18:59:01Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": null,
    "niches": [
     "ops"
@@ -8249,7 +10398,7 @@
    ],
    "posted": "2026-11-18T04:10:14Z",
    "first_seen": "2026-11-18T18:51:52Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": null,
    "niches": [
     "cs"
@@ -8313,7 +10462,7 @@
    ],
    "posted": "2026-11-18T01:42:03Z",
    "first_seen": "2026-11-20T18:36:46Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-17T01:42:03Z",
    "niches": [
     "ops"
@@ -8350,7 +10499,7 @@
    ],
    "posted": "2026-11-18T01:05:08Z",
    "first_seen": "2026-11-18T18:51:52Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-17T01:05:07Z",
    "niches": [
     "ops"
@@ -8444,7 +10593,7 @@
    ],
    "posted": "2026-11-16T15:45:32Z",
    "first_seen": "2026-11-16T20:29:33Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": null,
    "niches": [
     "marketing"
@@ -8476,7 +10625,7 @@
    ],
    "posted": "2026-11-16T15:45:07Z",
    "first_seen": "2026-11-16T20:29:33Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": null,
    "niches": [
     "sales"
@@ -8508,7 +10657,7 @@
    ],
    "posted": "2026-11-16T15:45:03Z",
    "first_seen": "2026-11-16T20:29:33Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": null,
    "niches": [
     "ops"
@@ -8581,7 +10730,7 @@
    ],
    "posted": "2026-11-15T22:24:31Z",
    "first_seen": "2026-11-16T20:29:33Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-01T08:00:00Z",
    "niches": [
     "video"
@@ -8661,7 +10810,7 @@
    ],
    "posted": "2026-11-15T12:41:09Z",
    "first_seen": "2026-11-15T17:11:41Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": null,
    "niches": [
     "ops"
@@ -8695,7 +10844,7 @@
    ],
    "posted": "2026-11-15T12:01:40Z",
    "first_seen": "2026-11-15T17:11:41Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": null,
    "niches": [
     "video"
@@ -8729,7 +10878,7 @@
    ],
    "posted": "2026-11-15T12:00:01Z",
    "first_seen": "2026-11-15T17:11:41Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": null,
    "niches": [
     "video"
@@ -8763,7 +10912,7 @@
    ],
    "posted": "2026-11-15T11:59:56Z",
    "first_seen": "2026-11-15T17:11:41Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": null,
    "niches": [
     "video"
@@ -8797,7 +10946,7 @@
    ],
    "posted": "2026-11-15T10:41:16Z",
    "first_seen": "2026-11-15T17:11:41Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": null,
    "niches": [
     "cs"
@@ -8829,7 +10978,7 @@
    ],
    "posted": "2026-11-15T10:16:23Z",
    "first_seen": "2026-11-15T17:11:41Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": null,
    "niches": [
     "ops"
@@ -9082,6 +11231,39 @@
     "Colombia"
    ],
    "location": "Argentina, Colombia, Philippines",
+   "type": "Full Time",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "578c3d49a240",
+   "title": "Video Editor / Storyboard Writer (Worldwide)",
+   "company": "RYZE Superfoods",
+   "url": "https://himalayas.app/companies/ryze-superfoods/jobs/video-editor-storyboard-writer-worldwide",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/ryze-superfoods/jobs/video-editor-storyboard-writer-worldwide",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-12T17:28:39Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2027-01-11T17:28:39Z",
+   "niches": [
+    "video"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil",
+    "Mexico"
+   ],
+   "location": "Brazil, Mexico, Nigeria, Romania, Serbia, United States",
    "type": "Full Time",
    "salary": "",
    "tags": []
@@ -9579,7 +11761,7 @@
    ],
    "posted": "2026-11-10T09:53:33Z",
    "first_seen": "2026-11-10T17:50:48Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-09T09:53:31Z",
    "niches": [
     "admin"
@@ -9663,7 +11845,7 @@
    ],
    "posted": "2026-11-10T03:42:35Z",
    "first_seen": "2026-11-10T17:50:48Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-09T03:42:34Z",
    "niches": [
     "sales"
@@ -9728,6 +11910,38 @@
    ]
   },
   {
+   "id": "02000b6b0652",
+   "title": "Video Editor",
+   "company": "Fyre Staffing Solutions",
+   "url": "https://himalayas.app/companies/fyre-staffing-solutions/jobs/video-editor",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/fyre-staffing-solutions/jobs/video-editor",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-10T02:25:07Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2027-01-09T02:25:07Z",
+   "niches": [
+    "video"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil",
+   "type": "Full Time",
+   "salary": "",
+   "tags": []
+  },
+  {
    "id": "777098463bea",
    "title": "Customer Success & Operations Manager (Costa Rica)",
    "company": "OperationsArmy",
@@ -9761,6 +11975,38 @@
    "tags": []
   },
   {
+   "id": "b5c3eba6cb04",
+   "title": "Sales Development Represantative",
+   "company": "LocalStack",
+   "url": "https://himalayas.app/companies/localstack/jobs/sales-development-represantative",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/localstack/jobs/sales-development-represantative",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-10T01:41:48Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2027-01-09T01:41:48Z",
+   "niches": [
+    "sales"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil, Canada, United Kingdom",
+   "type": "Full Time",
+   "salary": "USD 30k-48k / year",
+   "tags": []
+  },
+  {
    "id": "0d46921ee446",
    "title": "Client Success Manager",
    "company": "Seven Figure SMP",
@@ -9778,7 +12024,7 @@
    ],
    "posted": "2026-11-10T01:32:55Z",
    "first_seen": "2026-11-10T17:50:48Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-09T20:34:09Z",
    "niches": [
     "cs"
@@ -9808,7 +12054,7 @@
    ],
    "posted": "2026-11-10T00:20:51Z",
    "first_seen": "2026-11-10T17:50:48Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-09T00:20:50Z",
    "niches": [
     "video"
@@ -9848,6 +12094,38 @@
     "Argentina"
    ],
    "location": "Argentina",
+   "type": "Full Time",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "6ed981622f80",
+   "title": "SDR - Cold Caller (Brazil)",
+   "company": "OperationsArmy",
+   "url": "https://himalayas.app/companies/operationsarmy/jobs/sdr-cold-caller-brazil",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/operationsarmy/jobs/sdr-cold-caller-brazil",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-09T22:54:00Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2027-01-08T22:53:59Z",
+   "niches": [
+    "sales"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil",
    "type": "Full Time",
    "salary": "",
    "tags": []
@@ -10072,7 +12350,7 @@
    ],
    "posted": "2026-11-08T21:47:58Z",
    "first_seen": "2026-11-10T17:50:48Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": null,
    "niches": [
     "sales"
@@ -10353,7 +12631,7 @@
    ],
    "posted": "2026-11-08T04:26:46Z",
    "first_seen": "2026-11-08T16:41:05Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-05T05:11:10Z",
    "niches": [
     "video"
@@ -10383,7 +12661,7 @@
    ],
    "posted": "2026-11-08T04:22:21Z",
    "first_seen": "2026-11-09T20:44:13Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-07T15:56:46Z",
    "niches": [
     "onboarding"
@@ -10443,7 +12721,7 @@
    ],
    "posted": "2026-11-08T04:22:12Z",
    "first_seen": "2026-11-09T20:44:13Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-07T15:58:02Z",
    "niches": [
     "sales"
@@ -10503,7 +12781,7 @@
    ],
    "posted": "2026-11-08T04:22:03Z",
    "first_seen": "2026-11-08T16:41:05Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-07T16:00:16Z",
    "niches": [
     "video"
@@ -10533,7 +12811,7 @@
    ],
    "posted": "2026-11-08T04:21:53Z",
    "first_seen": "2026-11-08T16:41:05Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-07T16:01:40Z",
    "niches": [
     "copy"
@@ -10767,7 +13045,7 @@
    ],
    "posted": "2026-11-07T19:31:03Z",
    "first_seen": "2026-11-08T16:41:05Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-06T19:31:01Z",
    "niches": [
     "video"
@@ -10969,7 +13247,7 @@
    ],
    "posted": "2026-11-07T05:20:22Z",
    "first_seen": "2026-11-07T16:26:54Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2027-01-06T05:20:22Z",
    "niches": [
     "video"
@@ -11398,6 +13676,70 @@
    "tags": []
   },
   {
+   "id": "c271057b0aa7",
+   "title": "Inside Sales Representative - (HR30946DB)",
+   "company": "Sagan Recruitment",
+   "url": "https://himalayas.app/companies/sagan-recruitment/jobs/inside-sales-representative-hr30946db",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/sagan-recruitment/jobs/inside-sales-representative-hr30946db",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-06T03:37:15Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2027-01-05T03:37:12Z",
+   "niches": [
+    "sales"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil",
+   "type": "Full Time",
+   "salary": "USD 1.5k-2.5k / month",
+   "tags": []
+  },
+  {
+   "id": "afd821a9d6aa",
+   "title": "Human Resources Operations Lead - (HR31125DB)",
+   "company": "Sagan Recruitment",
+   "url": "https://himalayas.app/companies/sagan-recruitment/jobs/human-resources-operations-lead-hr31125db",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/sagan-recruitment/jobs/human-resources-operations-lead-hr31125db",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-06T01:32:01Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2027-01-05T01:32:01Z",
+   "niches": [
+    "ops"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil",
+   "type": "Contractor",
+   "salary": "USD 2k-2.5k / month",
+   "tags": []
+  },
+  {
    "id": "3fb44deb3243",
    "title": "Executive Assistant-Marketing (Job ID: JUNMEL1EA)",
    "company": "InsideOutVAS",
@@ -11663,7 +14005,7 @@
    ],
    "posted": "2026-11-05T08:54:10Z",
    "first_seen": "2026-11-05T18:01:40Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-05T08:54:10Z",
    "niches": [
     "copy"
@@ -11826,7 +14168,7 @@
    ],
    "posted": "2026-11-04T04:32:22Z",
    "first_seen": "2026-11-04T17:58:59Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-02T17:32:46Z",
    "niches": [
     "video"
@@ -11856,7 +14198,7 @@
    ],
    "posted": "2026-11-04T04:32:17Z",
    "first_seen": "2026-11-04T17:58:59Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-02T17:27:12Z",
    "niches": [
     "video"
@@ -11970,7 +14312,7 @@
    ],
    "posted": "2026-11-02T20:01:00Z",
    "first_seen": "2026-11-04T17:58:59Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": null,
    "niches": [
     "copy"
@@ -12007,7 +14349,7 @@
    ],
    "posted": "2026-11-02T18:19:47Z",
    "first_seen": "2026-11-02T11:09:04Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-02T08:50:18Z",
    "niches": [
     "admin"
@@ -12037,7 +14379,7 @@
    ],
    "posted": "2026-11-02T10:40:37Z",
    "first_seen": "2026-10-26T10:51:18Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-25T02:02:11Z",
    "niches": [
     "video"
@@ -12202,56 +14544,6 @@
    "tags": []
   },
   {
-   "id": "6ae6368d1b93",
-   "title": "Senior WordPress / WooCommerce Developer",
-   "company": "NTD Software",
-   "url": "https://himalayas.app/companies/ntd-software/jobs/senior-wordpress-woocommerce-developer",
-   "source": "Himalayas",
-   "source_type": "board",
-   "src_key": null,
-   "verification": "feed",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/ntd-software/jobs/senior-wordpress-woocommerce-developer",
-     "type": "board"
-    }
-   ],
-   "posted": "2026-11-01T13:10:18Z",
-   "first_seen": "2026-11-06T17:29:58Z",
-   "last_seen": "2026-11-11T17:53:50Z",
-   "expires": "2026-11-21T01:19:13Z",
-   "niches": [
-    "web"
-   ],
-   "scope": "countries",
-   "countries": [
-    "Argentina",
-    "Bolivia",
-    "Brazil",
-    "Chile",
-    "Colombia",
-    "Costa Rica",
-    "Cuba",
-    "Dominican Republic",
-    "Ecuador",
-    "El Salvador",
-    "Guatemala",
-    "Honduras",
-    "Mexico",
-    "Nicaragua",
-    "Panama",
-    "Paraguay",
-    "Peru",
-    "Uruguay",
-    "Venezuela"
-   ],
-   "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Boliv",
-   "type": "Contractor",
-   "salary": "",
-   "tags": []
-  },
-  {
    "id": "f5bab076b82f",
    "title": "Appointment Setter / Sales Development Representative (GHL)",
    "company": "HireBoost",
@@ -12369,7 +14661,7 @@
    ],
    "posted": "2026-11-01T12:43:48Z",
    "first_seen": "2026-11-02T11:09:04Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-11-30T16:01:39Z",
    "niches": [
     "copy"
@@ -12767,7 +15059,7 @@
    ],
    "posted": "2026-11-01T12:24:50Z",
    "first_seen": "2026-11-02T11:09:04Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-09T20:44:06Z",
    "niches": [
     "admin"
@@ -12817,7 +15109,7 @@
    ],
    "posted": "2026-11-01T12:24:35Z",
    "first_seen": "2026-11-02T11:09:04Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-09T08:21:52Z",
    "niches": [
     "web"
@@ -12867,7 +15159,7 @@
    ],
    "posted": "2026-11-01T12:20:26Z",
    "first_seen": "2026-11-02T11:09:04Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-11T10:57:30Z",
    "niches": [
     "web"
@@ -12979,7 +15271,7 @@
    ],
    "posted": "2026-11-01T12:16:10Z",
    "first_seen": "2026-10-19T19:01:20Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-11T19:50:03Z",
    "niches": [
     "web"
@@ -13079,7 +15371,7 @@
    ],
    "posted": "2026-11-01T12:15:47Z",
    "first_seen": "2026-11-02T11:09:04Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-11T14:31:24Z",
    "niches": [
     "video"
@@ -13129,7 +15421,7 @@
    ],
    "posted": "2026-11-01T12:15:45Z",
    "first_seen": "2026-11-02T11:09:04Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-12T09:56:54Z",
    "niches": [
     "ops"
@@ -13179,7 +15471,7 @@
    ],
    "posted": "2026-11-01T12:15:36Z",
    "first_seen": "2026-10-24T10:42:22Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-11T23:59:49Z",
    "niches": [
     "ops"
@@ -13270,7 +15562,7 @@
    ],
    "posted": "2026-11-01T12:14:01Z",
    "first_seen": "2026-10-24T10:42:22Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-13T08:19:00Z",
    "niches": [
     "admin"
@@ -13311,7 +15603,7 @@
    ],
    "posted": "2026-11-01T12:13:53Z",
    "first_seen": "2026-10-21T16:49:48Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-13T12:36:57Z",
    "niches": [
     "onboarding"
@@ -13411,7 +15703,7 @@
    ],
    "posted": "2026-11-01T12:09:04Z",
    "first_seen": "2026-10-21T16:49:48Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-16T00:53:06Z",
    "niches": [
     "onboarding"
@@ -13499,7 +15791,7 @@
    ],
    "posted": "2026-11-01T12:07:00Z",
    "first_seen": "2026-11-02T11:09:04Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-16T16:13:09Z",
    "niches": [
     "cs"
@@ -13599,7 +15891,7 @@
    ],
    "posted": "2026-11-01T12:06:47Z",
    "first_seen": "2026-11-02T11:09:04Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-17T01:23:51Z",
    "niches": [
     "admin"
@@ -13649,7 +15941,7 @@
    ],
    "posted": "2026-11-01T12:06:29Z",
    "first_seen": "2026-10-24T10:42:22Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-16T10:14:46Z",
    "niches": [
     "ops",
@@ -13700,7 +15992,7 @@
    ],
    "posted": "2026-11-01T12:04:42Z",
    "first_seen": "2026-11-05T18:01:40Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-17T12:32:53Z",
    "niches": [
     "ops"
@@ -13750,7 +16042,7 @@
    ],
    "posted": "2026-11-01T12:04:17Z",
    "first_seen": "2026-11-02T11:09:04Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-17T06:30:59Z",
    "niches": [
     "ops"
@@ -13944,7 +16236,7 @@
    ],
    "posted": "2026-11-01T12:02:35Z",
    "first_seen": "2026-11-17T19:11:22Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-28T05:42:21Z",
    "niches": [
     "admin"
@@ -14029,7 +16321,7 @@
    ],
    "posted": "2026-11-01T11:57:33Z",
    "first_seen": "2026-10-24T10:42:22Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-21T03:26:42Z",
    "niches": [
     "admin"
@@ -14079,7 +16371,7 @@
    ],
    "posted": "2026-11-01T11:55:45Z",
    "first_seen": "2026-11-02T11:09:04Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-21T12:29:41Z",
    "niches": [
     "cs"
@@ -14120,7 +16412,7 @@
    ],
    "posted": "2026-11-01T11:54:37Z",
    "first_seen": "2026-11-02T11:09:04Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-22T14:18:31Z",
    "niches": [
     "sales"
@@ -14203,7 +16495,7 @@
    ],
    "posted": "2026-11-01T11:51:16Z",
    "first_seen": "2026-11-02T11:09:04Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-28T01:48:44Z",
    "niches": [
     "admin"
@@ -14984,7 +17276,7 @@
    ],
    "posted": "2026-11-01T11:26:22Z",
    "first_seen": "2026-11-02T11:09:04Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-31T04:15:07Z",
    "niches": [
     "sales"
@@ -15414,6 +17706,38 @@
    "tags": []
   },
   {
+   "id": "ae0925cb68ff",
+   "title": "Virtual Assistant | Fluent English | Remote | U.S. Market",
+   "company": "Bluedot BPO Solutions",
+   "url": "https://himalayas.app/companies/bluedot-bpo-solutions/jobs/virtual-assistant-fluent-english-remote-u-s-market",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/bluedot-bpo-solutions/jobs/virtual-assistant-fluent-english-remote-u-s-market",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-10-29T23:15:51Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2026-12-28T23:15:50Z",
+   "niches": [
+    "admin"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil",
+   "type": "Full Time",
+   "salary": "",
+   "tags": []
+  },
+  {
    "id": "0cf75605a261",
    "title": "Power BI & Python Web Developer",
    "company": "Talan",
@@ -15629,6 +17953,38 @@
    "tags": []
   },
   {
+   "id": "44caaf80c566",
+   "title": "V101-Executive Assistant-Legal Executive Assistant",
+   "company": "Job Duck",
+   "url": "https://himalayas.app/companies/job-duck/jobs/v101-executive-assistant-legal-executive-assistant",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/job-duck/jobs/v101-executive-assistant-legal-executive-assistant",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-10-29T09:11:29Z",
+   "first_seen": "2026-11-21T17:33:11Z",
+   "last_seen": "2026-11-21T17:33:11Z",
+   "expires": "2026-12-21T09:42:10Z",
+   "niches": [
+    "admin"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Brazil"
+   ],
+   "location": "Brazil, South Africa, United States",
+   "type": "Full Time",
+   "salary": "USD 1.06k-1.15k / month",
+   "tags": []
+  },
+  {
    "id": "9dde00069161",
    "title": "Motion Graphics Editor",
    "company": "HIGHSCALE",
@@ -15743,16 +18099,11 @@
      "name": "Himalayas",
      "url": "https://himalayas.app/companies/simpletiger/jobs/web-developer-wordpress-hubspot-u-s-based-remote-contractor",
      "type": "board"
-    },
-    {
-     "name": "We Work Remotely",
-     "url": "https://weworkremotely.com/remote-jobs/simpletiger-web-developer-wordpress-hubspot-u-s-based-remote-contractor",
-     "type": "board"
     }
    ],
    "posted": "2026-10-29T01:49:10Z",
    "first_seen": "2026-10-29T10:57:10Z",
-   "last_seen": "2026-11-20T18:36:46Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-11-27T17:03:45Z",
    "niches": [
     "web"
@@ -15826,36 +18177,6 @@
    "location": "Argentina",
    "type": "Full Time",
    "salary": "",
-   "tags": []
-  },
-  {
-   "id": "1cb0056169a3",
-   "title": "Growth Marketing Manager – Paid Media & Klaviyo (AI-First)",
-   "company": "Nectar Life",
-   "url": "https://himalayas.app/companies/nectar-life/jobs/growth-marketing-manager-paid-media-klaviyo-ai-first",
-   "source": "Himalayas",
-   "source_type": "board",
-   "src_key": null,
-   "verification": "feed",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/nectar-life/jobs/growth-marketing-manager-paid-media-klaviyo-ai-first",
-     "type": "board"
-    }
-   ],
-   "posted": "2026-10-27T19:50:11Z",
-   "first_seen": "2026-11-03T01:10:02Z",
-   "last_seen": "2026-11-20T18:36:46Z",
-   "expires": "2026-11-21T00:02:59Z",
-   "niches": [
-    "marketing"
-   ],
-   "scope": "worldwide",
-   "countries": [],
-   "location": "Worldwide",
-   "type": "Full Time",
-   "salary": "USD 55k-70k / year",
    "tags": []
   },
   {
@@ -16075,7 +18396,7 @@
    ],
    "posted": "2026-10-24T05:44:23Z",
    "first_seen": "2026-10-24T10:42:22Z",
-   "last_seen": "2026-11-16T20:29:33Z",
+   "last_seen": "2026-11-21T17:33:11Z",
    "expires": "2026-12-23T05:44:23Z",
    "niches": [
     "video"
@@ -16182,207 +18503,6 @@
    ],
    "location": "Costa Rica",
    "type": "Full Time",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "3a25c9845688",
-   "title": "Mid- or Senior-Level Motion Graphics Designer (Healthcare/Corporate, strong typo",
-   "company": "Authentica Media",
-   "url": "https://himalayas.app/companies/authentica-media/jobs/mid-or-senior-level-motion-graphics-designer-healthcare-corporate-strong-typo",
-   "source": "Himalayas",
-   "source_type": "board",
-   "src_key": null,
-   "verification": "feed",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/authentica-media/jobs/mid-or-senior-level-motion-graphics-designer-healthcare-corporate-strong-typo",
-     "type": "board"
-    }
-   ],
-   "posted": "2026-10-22T19:31:33Z",
-   "first_seen": "2026-11-17T19:11:22Z",
-   "last_seen": "2026-11-18T18:51:52Z",
-   "expires": "2026-11-21T00:26:55Z",
-   "niches": [
-    "video"
-   ],
-   "scope": "countries",
-   "countries": [
-    "Argentina",
-    "Brazil",
-    "Chile",
-    "Colombia",
-    "Costa Rica",
-    "Mexico",
-    "Peru",
-    "Venezuela"
-   ],
-   "location": "Argentina, Brazil, Canada, Chile, Colombia, Costa Rica, Mexico, Peru, United Kingdom, Unit",
-   "type": "Contractor",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "7c5df6740080",
-   "title": "WordPress Developer",
-   "company": "Hire Hangar",
-   "url": "https://himalayas.app/companies/hire-hangar/jobs/wordpress-developer",
-   "source": "Himalayas",
-   "source_type": "board",
-   "src_key": null,
-   "verification": "feed",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/hire-hangar/jobs/wordpress-developer",
-     "type": "board"
-    }
-   ],
-   "posted": "2026-10-22T03:28:07Z",
-   "first_seen": "2026-10-22T10:44:24Z",
-   "last_seen": "2026-11-16T20:29:33Z",
-   "expires": "2026-12-21T03:28:06Z",
-   "niches": [
-    "web"
-   ],
-   "scope": "countries",
-   "countries": [
-    "Argentina",
-    "Colombia",
-    "Dominican Republic",
-    "Honduras",
-    "Mexico",
-    "Nicaragua",
-    "Peru"
-   ],
-   "location": "Argentina, Belize, Colombia, Dominican Republic, Honduras, Mexico, Nicaragua, Peru, South ",
-   "type": "Contractor",
-   "salary": "USD 1.5k-2k / month",
-   "tags": []
-  },
-  {
-   "id": "76cdb74e2b20",
-   "title": "Content Writer",
-   "company": "Pavago",
-   "url": "https://himalayas.app/companies/pavago/jobs/content-writer",
-   "source": "Himalayas",
-   "source_type": "board",
-   "src_key": null,
-   "verification": "feed",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/pavago/jobs/content-writer",
-     "type": "board"
-    }
-   ],
-   "posted": "2026-10-22T00:56:09Z",
-   "first_seen": "2026-10-24T10:42:22Z",
-   "last_seen": "2026-11-12T18:19:42Z",
-   "expires": "2026-12-21T00:56:08Z",
-   "niches": [
-    "copy"
-   ],
-   "scope": "countries",
-   "countries": [
-    "Colombia"
-   ],
-   "location": "Colombia",
-   "type": "Full Time",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "53f97e321e88",
-   "title": "Youtube Video Editor",
-   "company": "ScaleJet",
-   "url": "https://himalayas.app/companies/scalejet/jobs/youtube-video-editor",
-   "source": "Himalayas",
-   "source_type": "board",
-   "src_key": null,
-   "verification": "feed",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/scalejet/jobs/youtube-video-editor",
-     "type": "board"
-    }
-   ],
-   "posted": "2026-10-22T00:19:05Z",
-   "first_seen": "2026-10-23T10:42:52Z",
-   "last_seen": "2026-11-16T20:29:33Z",
-   "expires": "2026-12-21T00:19:04Z",
-   "niches": [
-    "video"
-   ],
-   "scope": "countries",
-   "countries": [
-    "Argentina"
-   ],
-   "location": "Argentina",
-   "type": "Full Time",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "bac4a9573263",
-   "title": "YouTube Scriptwriter",
-   "company": "MOTIONART",
-   "url": "https://himalayas.app/companies/motionart/jobs/youtube-scriptwriter",
-   "source": "Himalayas",
-   "source_type": "board",
-   "src_key": null,
-   "verification": "feed",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/motionart/jobs/youtube-scriptwriter",
-     "type": "board"
-    }
-   ],
-   "posted": "2026-10-21T21:06:43Z",
-   "first_seen": "2026-10-22T10:44:24Z",
-   "last_seen": "2026-11-20T18:36:46Z",
-   "expires": "2026-11-20T21:00:00Z",
-   "niches": [
-    "copy"
-   ],
-   "scope": "worldwide",
-   "countries": [],
-   "location": "Worldwide",
-   "type": "Contractor",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "04c1eecacaef",
-   "title": "YouTube Video Editor",
-   "company": "MOTIONART",
-   "url": "https://himalayas.app/companies/motionart/jobs/youtube-video-editor",
-   "source": "Himalayas",
-   "source_type": "board",
-   "src_key": null,
-   "verification": "feed",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/motionart/jobs/youtube-video-editor",
-     "type": "board"
-    }
-   ],
-   "posted": "2026-10-21T21:06:42Z",
-   "first_seen": "2026-10-22T10:44:24Z",
-   "last_seen": "2026-11-20T18:36:46Z",
-   "expires": "2026-11-20T21:00:00Z",
-   "niches": [
-    "video"
-   ],
-   "scope": "worldwide",
-   "countries": [],
-   "location": "Worldwide",
-   "type": "Contractor",
    "salary": "",
    "tags": []
   }
