@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-22T17:49:51Z",
+ "generated_at": "2026-11-23T22:03:10Z",
  "nota": "Vacantes remotas en tus areas que NO se publicaron y por que.",
  "excluded": [
   {
@@ -111,6 +111,13 @@
    "company": "Stripe",
    "title": "Risk Operations Analyst",
    "url": "https://stripe.com/jobs/search?gh_jid=7230921",
+   "location": "Chicago, Atlanta, US-Remote, Toro",
+   "reason": "Ubicación fuera de LATAM: Chicago, Atlanta, US-Remote, Toro"
+  },
+  {
+   "company": "Stripe",
+   "title": "Risk Operations Analyst - Restricted Business Operations ",
+   "url": "https://stripe.com/jobs/search?gh_jid=8175824",
    "location": "Chicago, Atlanta, US-Remote, Toro",
    "reason": "Ubicación fuera de LATAM: Chicago, Atlanta, US-Remote, Toro"
   },
