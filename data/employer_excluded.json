@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-24T20:39:46Z",
+ "generated_at": "2026-11-25T19:56:43Z",
  "nota": "Vacantes remotas en tus areas que NO se publicaron y por que.",
  "excluded": [
   {
@@ -8,20 +8,6 @@
    "url": "https://job-boards.greenhouse.io/airtable/jobs/8936208002",
    "location": "Remote - US",
    "reason": "Ubicación fuera de LATAM: Remote - US"
-  },
-  {
-   "company": "Apollo",
-   "title": "Head of Partner Programs, Strategy and Operations",
-   "url": "https://job-boards.greenhouse.io/apolloio/jobs/6178921004",
-   "location": "Remote, United States",
-   "reason": "Ubicación fuera de LATAM: Remote, United States"
-  },
-  {
-   "company": "ClickUp",
-   "title": "Senior Technical Account Manager - Customer Success (AMER)",
-   "url": "https://jobs.ashbyhq.com/clickup/f0763501-cbdd-498d-91a3-c88e4e3b93a0",
-   "location": "United States; United States",
-   "reason": "Ubicación fuera de LATAM: United States; United States"
   },
   {
    "company": "Help Scout",
@@ -36,6 +22,13 @@
    "url": "https://jobs.ashbyhq.com/jobber/59ca75cc-f5eb-4e9d-9025-749f3569e350",
    "location": "Remote; Canada",
    "reason": "Ubicación fuera de LATAM: Remote; Canada"
+  },
+  {
+   "company": "Kit",
+   "title": "Senior Software Engineer II, Agentic Apps",
+   "url": "https://jobs.ashbyhq.com/kit/e4cef437-3275-4bfd-9923-2bf386667fb6",
+   "location": "Remote; United States",
+   "reason": "Ubicación fuera de LATAM: Remote; United States"
   },
   {
    "company": "Stripe",
