@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T18:43:40Z",
+ "generated_at": "2026-12-07T23:49:58Z",
  "nota": "Vacantes remotas en tus areas que NO se publicaron y por que.",
  "excluded": [
   {
@@ -15,13 +15,6 @@
    "url": "https://jobs.ashbyhq.com/helpscout/39814760-0b27-4c07-b06b-5438fcff5ede",
    "location": "United States; United States",
    "reason": "Ubicación fuera de LATAM: United States; United States"
-  },
-  {
-   "company": "Jobber",
-   "title": "GTM Operations Lead",
-   "url": "https://jobs.ashbyhq.com/jobber/59ca75cc-f5eb-4e9d-9025-749f3569e350",
-   "location": "Remote; Canada",
-   "reason": "Ubicación fuera de LATAM: Remote; Canada"
   },
   {
    "company": "Kit",
@@ -120,6 +113,13 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8315943",
    "location": "US Remote",
    "reason": "Ubicación fuera de LATAM: US Remote"
+  },
+  {
+   "company": "Stripe",
+   "title": "Recruiting Business Operations Analyst",
+   "url": "https://stripe.com/jobs/search?gh_jid=8404120",
+   "location": "US-Remote, Chicago, Atlanta",
+   "reason": "Ubicación fuera de LATAM: US-Remote, Chicago, Atlanta"
   },
   {
    "company": "Stripe",
