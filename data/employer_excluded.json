@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T21:56:39Z",
+ "generated_at": "2026-12-10T00:54:46Z",
  "nota": "Vacantes remotas en tus areas que NO se publicaron y por que.",
  "excluded": [
   {
@@ -43,13 +43,6 @@
    "url": "https://stripe.com/jobs/search?gh_jid=7584016",
    "location": "San Francisco, Seattle, New York, Chicago, Remote in the US",
    "reason": "Ubicación fuera de LATAM: San Francisco, Seattle, New York, Chicago, Remote in the US"
-  },
-  {
-   "company": "Stripe",
-   "title": "Commercial Credit Operations Manager",
-   "url": "https://stripe.com/jobs/search?gh_jid=8213951",
-   "location": "Chicago, Atlanta, US-Remote, Toronto ",
-   "reason": "Ubicación fuera de LATAM: Chicago, Atlanta, US-Remote, Toronto "
   },
   {
    "company": "Stripe",
