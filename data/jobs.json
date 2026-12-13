@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at": "2026-12-12T03:22:59Z",
-  "total": 552,
+  "generated_at": "2026-12-13T02:00:09Z",
+  "total": 548,
   "niches": [
    {
     "id": "video",
@@ -81,35 +81,35 @@
     "name": "Remotive",
     "home": "https://remotive.com",
     "ok": true,
-    "fetched": 13,
+    "fetched": 12,
     "kept": 3
    },
    {
     "name": "Himalayas",
     "home": "https://himalayas.app",
     "ok": true,
-    "fetched": 609,
-    "kept": 477
+    "fetched": 589,
+    "kept": 475
    },
    {
     "name": "We Work Remotely",
     "home": "https://weworkremotely.com",
     "ok": true,
     "fetched": 100,
-    "kept": 39
+    "kept": 36
    },
    {
     "name": "Jobicy",
     "home": "https://jobicy.com",
     "ok": true,
-    "fetched": 198,
-    "kept": 36
+    "fetched": 211,
+    "kept": 35
    },
    {
     "name": "Working Nomads",
     "home": "https://www.workingnomads.com",
     "ok": true,
-    "fetched": 39,
+    "fetched": 38,
     "kept": 1
    }
   ],
@@ -255,7 +255,7 @@
     "ats": "greenhouse",
     "home": "https://job-boards.greenhouse.io/stripe",
     "ok": true,
-    "open": 733,
+    "open": 732,
     "candidates": 15,
     "kept": 0
    },
@@ -271,6 +271,458 @@
   ]
  },
  "jobs": [
+  {
+   "id": "46c01380f7c9",
+   "title": "Business Development Representative | US BU | LATAM-based",
+   "company": "Evercam",
+   "url": "https://himalayas.app/companies/evercam/jobs/business-development-representative-us-bu-latam-based",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/evercam/jobs/business-development-representative-us-bu-latam-based",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-12-13T00:24:02Z",
+   "first_seen": "2026-12-13T02:00:09Z",
+   "last_seen": "2026-12-13T02:00:09Z",
+   "expires": "2027-02-11T00:24:02Z",
+   "niches": [
+    "sales"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Argentina",
+    "Bolivia",
+    "Brazil",
+    "Chile",
+    "Colombia",
+    "Costa Rica",
+    "Cuba",
+    "Dominican Republic",
+    "Ecuador",
+    "El Salvador",
+    "Guatemala",
+    "Honduras",
+    "Mexico",
+    "Nicaragua",
+    "Panama",
+    "Paraguay",
+    "Peru",
+    "Uruguay",
+    "Venezuela"
+   ],
+   "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Boliv",
+   "type": "Contractor",
+   "salary": "USD 2.5k-2.7k / month",
+   "tags": []
+  },
+  {
+   "id": "e3a9f95f43ad",
+   "title": "COPYWRITER | COPY, FUNNELS & AUTOMATIONS",
+   "company": "Selection Book",
+   "url": "https://himalayas.app/companies/selection-book/jobs/copywriter-copy-funnels-automations",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/selection-book/jobs/copywriter-copy-funnels-automations",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-12-12T19:30:50Z",
+   "first_seen": "2026-12-13T02:00:09Z",
+   "last_seen": "2026-12-13T02:00:09Z",
+   "expires": "2026-12-31T03:50:00Z",
+   "niches": [
+    "copy"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Argentina",
+    "Bolivia",
+    "Brazil",
+    "Chile",
+    "Colombia",
+    "Costa Rica",
+    "Cuba",
+    "Dominican Republic",
+    "Ecuador",
+    "El Salvador",
+    "Guatemala",
+    "Honduras",
+    "Mexico",
+    "Nicaragua",
+    "Panama",
+    "Paraguay",
+    "Peru",
+    "Uruguay",
+    "Venezuela"
+   ],
+   "location": "Albania, Andorra, Anguilla, Antigua and Barbuda, Argentina, Aruba, Austria, Bahamas, Barba",
+   "type": "Full Time",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "5a81b57fff40",
+   "title": "Operations Coordinator",
+   "company": "Latino Legends",
+   "url": "https://himalayas.app/companies/latino-legends/jobs/operations-coordinator",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/latino-legends/jobs/operations-coordinator",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-12-12T18:40:21Z",
+   "first_seen": "2026-12-13T02:00:09Z",
+   "last_seen": "2026-12-13T02:00:09Z",
+   "expires": "2027-02-10T18:40:20Z",
+   "niches": [
+    "ops"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Argentina",
+    "Bolivia",
+    "Brazil",
+    "Chile",
+    "Colombia",
+    "Costa Rica",
+    "Cuba",
+    "Dominican Republic",
+    "Ecuador",
+    "El Salvador",
+    "Guatemala",
+    "Honduras",
+    "Mexico",
+    "Nicaragua",
+    "Panama",
+    "Paraguay",
+    "Peru",
+    "Uruguay",
+    "Venezuela"
+   ],
+   "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Boliv",
+   "type": "Contractor",
+   "salary": "USD 1.4k / month",
+   "tags": []
+  },
+  {
+   "id": "52b7d1dfb27e",
+   "title": "Enterprise Customer Success Manager",
+   "company": "Samsara",
+   "url": "https://weworkremotely.com/remote-jobs/samsara-enterprise-customer-success-manager-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+   "source": "We Work Remotely",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "We Work Remotely",
+     "url": "https://weworkremotely.com/remote-jobs/samsara-enterprise-customer-success-manager-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-12-12T18:33:23Z",
+   "first_seen": "2026-12-13T02:00:09Z",
+   "last_seen": "2026-12-13T02:00:09Z",
+   "expires": "2027-01-11T18:33:23Z",
+   "niches": [
+    "cs"
+   ],
+   "scope": "worldwide",
+   "countries": [],
+   "location": "Anywhere in the World",
+   "type": "Full-Time",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "8fe934329979",
+   "title": "0926 - 234WOO - Business Operations Coordinator",
+   "company": "TalentCross",
+   "url": "https://himalayas.app/companies/talentcross/jobs/0926-234woo-business-operations-coordinator",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/talentcross/jobs/0926-234woo-business-operations-coordinator",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-12-12T16:52:09Z",
+   "first_seen": "2026-12-13T02:00:09Z",
+   "last_seen": "2026-12-13T02:00:09Z",
+   "expires": "2027-02-10T16:52:09Z",
+   "niches": [
+    "ops"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Argentina",
+    "Bolivia",
+    "Brazil",
+    "Chile",
+    "Colombia",
+    "Costa Rica",
+    "Cuba",
+    "Dominican Republic",
+    "Ecuador",
+    "El Salvador",
+    "Guatemala",
+    "Honduras",
+    "Mexico",
+    "Nicaragua",
+    "Panama",
+    "Paraguay",
+    "Peru",
+    "Uruguay",
+    "Venezuela"
+   ],
+   "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Boliv",
+   "type": "Full Time",
+   "salary": "USD 1.8k-2.5k / month",
+   "tags": []
+  },
+  {
+   "id": "618610f98e63",
+   "title": "Marketing & Operations Project Coordinator",
+   "company": "Motum",
+   "url": "https://himalayas.app/companies/motum/jobs/marketing-operations-project-coordinator",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/motum/jobs/marketing-operations-project-coordinator",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-12-12T16:51:44Z",
+   "first_seen": "2026-12-13T02:00:09Z",
+   "last_seen": "2026-12-13T02:00:09Z",
+   "expires": "2027-02-10T16:51:44Z",
+   "niches": [
+    "ops"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Argentina",
+    "Bolivia",
+    "Brazil",
+    "Chile",
+    "Colombia",
+    "Costa Rica",
+    "Cuba",
+    "Dominican Republic",
+    "Ecuador",
+    "El Salvador",
+    "Guatemala",
+    "Honduras",
+    "Mexico",
+    "Nicaragua",
+    "Panama",
+    "Paraguay",
+    "Peru",
+    "Uruguay",
+    "Venezuela"
+   ],
+   "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Boliv",
+   "type": "Contractor",
+   "salary": "USD 2k / month",
+   "tags": []
+  },
+  {
+   "id": "db1189496ecc",
+   "title": "Wordpress Developer (Elementor + Divi)",
+   "company": "Motum",
+   "url": "https://himalayas.app/companies/motum/jobs/wordpress-developer-elementor-divi",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/motum/jobs/wordpress-developer-elementor-divi",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-12-12T16:50:33Z",
+   "first_seen": "2026-12-13T02:00:09Z",
+   "last_seen": "2026-12-13T02:00:09Z",
+   "expires": "2027-02-10T16:50:33Z",
+   "niches": [
+    "web"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Argentina",
+    "Bolivia",
+    "Brazil",
+    "Chile",
+    "Colombia",
+    "Costa Rica",
+    "Cuba",
+    "Dominican Republic",
+    "Ecuador",
+    "El Salvador",
+    "Guatemala",
+    "Honduras",
+    "Mexico",
+    "Nicaragua",
+    "Panama",
+    "Paraguay",
+    "Peru",
+    "Uruguay",
+    "Venezuela"
+   ],
+   "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Boliv",
+   "type": "Full Time",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "1e454f188ee7",
+   "title": "Executive Assistant",
+   "company": "Health Quality Innovators",
+   "url": "https://himalayas.app/companies/health-quality-innovators/jobs/executive-assistant",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/health-quality-innovators/jobs/executive-assistant",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-12-12T07:03:25Z",
+   "first_seen": "2026-12-13T02:00:09Z",
+   "last_seen": "2026-12-13T02:00:09Z",
+   "expires": "2027-02-10T07:03:24Z",
+   "niches": [
+    "admin"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Costa Rica",
+    "Cuba",
+    "Dominican Republic",
+    "El Salvador",
+    "Guatemala",
+    "Honduras",
+    "Mexico",
+    "Nicaragua",
+    "Panama"
+   ],
+   "location": "Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eu",
+   "type": "Full Time",
+   "salary": "USD 45k-65k / year",
+   "tags": []
+  },
+  {
+   "id": "46fcfcefe49a",
+   "title": "Customer Success Systems, Revenue Ops",
+   "company": "TRM Labs",
+   "url": "https://jobicy.com/jobs/168584-customer-success-systems-revenue-ops",
+   "source": "Jobicy",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Jobicy",
+     "url": "https://jobicy.com/jobs/168584-customer-success-systems-revenue-ops",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-12-12T05:40:39Z",
+   "first_seen": "2026-12-13T02:00:09Z",
+   "last_seen": "2026-12-13T02:00:09Z",
+   "expires": null,
+   "niches": [
+    "cs"
+   ],
+   "scope": "latam",
+   "countries": [],
+   "location": "LATAM, USA",
+   "type": "Full-Time",
+   "salary": "",
+   "tags": [
+    "Customer Support & Success"
+   ]
+  },
+  {
+   "id": "ccd0c608f472",
+   "title": "Customer Success Manager",
+   "company": "Search Atlas",
+   "url": "https://himalayas.app/companies/search-atlas/jobs/customer-success-manager",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/search-atlas/jobs/customer-success-manager",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-12-12T04:22:10Z",
+   "first_seen": "2026-12-13T02:00:09Z",
+   "last_seen": "2026-12-13T02:00:09Z",
+   "expires": "2027-02-10T04:22:09Z",
+   "niches": [
+    "cs"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Argentina",
+    "Bolivia",
+    "Brazil",
+    "Chile",
+    "Colombia",
+    "Costa Rica",
+    "Cuba",
+    "Dominican Republic",
+    "Ecuador",
+    "El Salvador",
+    "Guatemala",
+    "Honduras",
+    "Mexico",
+    "Nicaragua",
+    "Panama",
+    "Paraguay",
+    "Peru",
+    "Uruguay",
+    "Venezuela"
+   ],
+   "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Boliv",
+   "type": "Contractor",
+   "salary": "USD 17-22 / hour",
+   "tags": []
+  },
   {
    "id": "e0238b64e6e8",
    "title": "Sales Training, QA and Onboarding Specialist",
@@ -326,7 +778,7 @@
    ],
    "posted": "2026-12-12T02:56:08Z",
    "first_seen": "2026-12-12T03:22:59Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-02-10T02:56:08Z",
    "niches": [
     "marketing"
@@ -369,7 +821,7 @@
    ],
    "posted": "2026-12-12T02:53:57Z",
    "first_seen": "2026-12-12T03:22:59Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-02-10T02:53:57Z",
    "niches": [
     "cs"
@@ -408,7 +860,7 @@
    ],
    "posted": "2026-12-12T02:48:17Z",
    "first_seen": "2026-12-12T03:22:59Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-02-10T02:48:16Z",
    "niches": [
     "sales"
@@ -463,6 +915,38 @@
    "tags": []
   },
   {
+   "id": "715c5cfd6c56",
+   "title": "Client Onboarding Specialist (LATAM)",
+   "company": "Fiesta Health",
+   "url": "https://himalayas.app/companies/fiesta-health/jobs/client-onboarding-specialist-latam-413753081",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/fiesta-health/jobs/client-onboarding-specialist-latam-413753081",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-12-12T02:24:26Z",
+   "first_seen": "2026-12-13T02:00:09Z",
+   "last_seen": "2026-12-13T02:00:09Z",
+   "expires": "2027-02-10T02:24:25Z",
+   "niches": [
+    "onboarding"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Honduras"
+   ],
+   "location": "Honduras",
+   "type": "Contractor",
+   "salary": "USD 1k-1.5k / month",
+   "tags": []
+  },
+  {
    "id": "8c20523a7af2",
    "title": "Video Editor (YouTube & Podcast Content)",
    "company": "Hire Hangar",
@@ -480,7 +964,7 @@
    ],
    "posted": "2026-12-12T00:38:04Z",
    "first_seen": "2026-12-12T03:22:59Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-02-10T00:38:03Z",
    "niches": [
     "video"
@@ -507,6 +991,44 @@
    "tags": []
   },
   {
+   "id": "8dc0f70e5a48",
+   "title": "Business Development Representative (BDR), CPG Consulting",
+   "company": "Hire Hangar",
+   "url": "https://himalayas.app/companies/hire-hangar/jobs/business-development-representative-bdr-cpg-consulting",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/hire-hangar/jobs/business-development-representative-bdr-cpg-consulting",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-12-12T00:17:07Z",
+   "first_seen": "2026-12-13T02:00:09Z",
+   "last_seen": "2026-12-13T02:00:09Z",
+   "expires": "2027-02-10T00:17:07Z",
+   "niches": [
+    "sales"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Bolivia",
+    "Chile",
+    "Colombia",
+    "Ecuador",
+    "Mexico",
+    "Paraguay",
+    "Peru"
+   ],
+   "location": "Belize, Bolivia, Chile, Colombia, Ecuador, Egypt, Ethiopia, Mexico, Morocco, Paraguay, Per",
+   "type": "Contractor",
+   "salary": "USD 900-1.8k / month",
+   "tags": []
+  },
+  {
    "id": "ab4b8ece06ba",
    "title": "Office Manager – Plumbing & HVAC (Remote, Housecall Pro) ***LATAM APPLICANTS***",
    "company": "Offshore Launch",
@@ -524,7 +1046,7 @@
    ],
    "posted": "2026-12-12T00:10:27Z",
    "first_seen": "2026-12-12T03:22:59Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-02-10T00:10:27Z",
    "niches": [
     "admin"
@@ -574,7 +1096,7 @@
    ],
    "posted": "2026-12-11T21:47:59Z",
    "first_seen": "2026-12-12T03:22:59Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-02-09T21:47:58Z",
    "niches": [
     "copy"
@@ -664,7 +1186,7 @@
    ],
    "posted": "2026-12-11T16:44:15Z",
    "first_seen": "2026-12-12T03:22:59Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-02-09T16:44:15Z",
    "niches": [
     "video"
@@ -714,7 +1236,7 @@
    ],
    "posted": "2026-12-11T16:42:10Z",
    "first_seen": "2026-12-12T03:22:59Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-02-09T16:42:10Z",
    "niches": [
     "web"
@@ -780,7 +1302,7 @@
    ],
    "posted": "2026-12-11T16:40:50Z",
    "first_seen": "2026-12-12T03:22:59Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-02-09T16:40:50Z",
    "niches": [
     "admin"
@@ -830,7 +1352,7 @@
    ],
    "posted": "2026-12-11T16:40:50Z",
    "first_seen": "2026-12-12T03:22:59Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-02-09T16:40:50Z",
    "niches": [
     "admin"
@@ -880,7 +1402,7 @@
    ],
    "posted": "2026-12-11T16:05:13Z",
    "first_seen": "2026-12-12T03:22:59Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-02-09T16:05:12Z",
    "niches": [
     "cs"
@@ -917,7 +1439,7 @@
    ],
    "posted": "2026-12-11T13:37:01Z",
    "first_seen": "2026-12-12T03:22:59Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": null,
    "niches": [
     "ai"
@@ -951,7 +1473,7 @@
    ],
    "posted": "2026-12-11T12:45:43Z",
    "first_seen": "2026-12-12T03:22:59Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": null,
    "niches": [
     "ops"
@@ -983,7 +1505,7 @@
    ],
    "posted": "2026-12-11T05:28:22Z",
    "first_seen": "2026-12-12T03:22:59Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-02-09T05:28:21Z",
    "niches": [
     "sales"
@@ -1023,7 +1545,7 @@
    ],
    "posted": "2026-12-11T04:32:28Z",
    "first_seen": "2026-12-12T03:22:59Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": null,
    "niches": [
     "cs"
@@ -1057,7 +1579,7 @@
    ],
    "posted": "2026-12-11T04:31:49Z",
    "first_seen": "2026-12-12T03:22:59Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": null,
    "niches": [
     "cs"
@@ -1091,7 +1613,7 @@
    ],
    "posted": "2026-12-11T03:24:26Z",
    "first_seen": "2026-12-12T03:22:59Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": null,
    "niches": [
     "marketing"
@@ -1123,7 +1645,7 @@
    ],
    "posted": "2026-12-11T03:24:10Z",
    "first_seen": "2026-12-12T03:22:59Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": null,
    "niches": [
     "marketing"
@@ -1155,7 +1677,7 @@
    ],
    "posted": "2026-12-11T03:21:39Z",
    "first_seen": "2026-12-12T03:22:59Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": null,
    "niches": [
     "marketing"
@@ -1187,7 +1709,7 @@
    ],
    "posted": "2026-12-10T19:31:47Z",
    "first_seen": "2026-12-11T03:28:44Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-07T23:32:41Z",
    "niches": [
     "admin"
@@ -1237,7 +1759,7 @@
    ],
    "posted": "2026-12-10T19:08:17Z",
    "first_seen": "2026-12-11T03:28:44Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-02-08T19:08:17Z",
    "niches": [
     "sales"
@@ -1377,7 +1899,7 @@
    ],
    "posted": "2026-12-10T18:20:25Z",
    "first_seen": "2026-12-11T03:28:44Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-02-08T18:20:25Z",
    "niches": [
     "video"
@@ -1407,7 +1929,7 @@
    ],
    "posted": "2026-12-10T17:27:59Z",
    "first_seen": "2026-12-04T19:03:53Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-02-08T17:27:59Z",
    "niches": [
     "ops"
@@ -1457,7 +1979,7 @@
    ],
    "posted": "2026-12-10T16:43:06Z",
    "first_seen": "2026-12-11T03:28:44Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-02-08T16:43:06Z",
    "niches": [
     "video"
@@ -1486,6 +2008,53 @@
    ],
    "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Boliv",
    "type": "Contractor",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "ce90dd815da5",
+   "title": "Video Editor & Motion Graphics Designer LATAM",
+   "company": "TubeScience",
+   "url": "https://himalayas.app/companies/tubescience/jobs/video-editor-motion-graphics-designer-latam-5012427428",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/tubescience/jobs/video-editor-motion-graphics-designer-latam-5012427428",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-12-10T16:42:39Z",
+   "first_seen": "2026-12-13T02:00:09Z",
+   "last_seen": "2026-12-13T02:00:09Z",
+   "expires": "2027-02-08T16:42:39Z",
+   "niches": [
+    "video"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Argentina",
+    "Bolivia",
+    "Brazil",
+    "Chile",
+    "Colombia",
+    "Costa Rica",
+    "Ecuador",
+    "El Salvador",
+    "Guatemala",
+    "Honduras",
+    "Nicaragua",
+    "Panama",
+    "Paraguay",
+    "Peru",
+    "Uruguay",
+    "Venezuela"
+   ],
+   "location": "Argentina, Belize, Bolivia, Brazil, Chile, Colombia, Costa Rica, Ecuador, El Salvador, Fal",
+   "type": "Full Time",
    "salary": "",
    "tags": []
   },
@@ -1539,7 +2108,7 @@
    ],
    "posted": "2026-12-10T16:41:10Z",
    "first_seen": "2026-12-12T03:22:59Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-02-08T16:41:10Z",
    "niches": [
     "ops"
@@ -1589,7 +2158,7 @@
    ],
    "posted": "2026-12-10T16:37:16Z",
    "first_seen": "2026-12-04T19:03:53Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-02-08T16:37:16Z",
    "niches": [
     "video"
@@ -1672,7 +2241,7 @@
    ],
    "posted": "2026-12-10T08:01:04Z",
    "first_seen": "2026-12-12T03:22:59Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": null,
    "niches": [
     "ops"
@@ -1759,7 +2328,7 @@
    ],
    "posted": "2026-12-10T00:43:35Z",
    "first_seen": "2026-12-10T00:54:46Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-09T00:40:58Z",
    "niches": [
     "admin"
@@ -1789,7 +2358,7 @@
    ],
    "posted": "2026-12-09T22:47:10Z",
    "first_seen": "2026-12-10T00:54:46Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-08T22:47:10Z",
    "niches": [
     "video"
@@ -1851,7 +2420,7 @@
    ],
    "posted": "2026-12-09T21:12:56Z",
    "first_seen": "2026-12-10T00:54:46Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-02-07T21:12:56Z",
    "niches": [
     "sales"
@@ -1934,7 +2503,7 @@
    ],
    "posted": "2026-12-09T19:30:33Z",
    "first_seen": "2026-12-11T03:28:44Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-07T15:27:58Z",
    "niches": [
     "video"
@@ -2016,7 +2585,7 @@
    ],
    "posted": "2026-12-09T16:52:18Z",
    "first_seen": "2026-12-11T03:28:44Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-02-07T16:52:18Z",
    "niches": [
     "web"
@@ -2066,7 +2635,7 @@
    ],
    "posted": "2026-12-09T15:29:55Z",
    "first_seen": "2026-11-23T22:03:10Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-02-07T15:29:55Z",
    "niches": [
     "sales"
@@ -2135,7 +2704,7 @@
    ],
    "posted": "2026-12-09T11:06:53Z",
    "first_seen": "2026-12-10T00:54:46Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-02-07T11:06:53Z",
    "niches": [
     "video"
@@ -2247,7 +2816,7 @@
    ],
    "posted": "2026-12-09T05:27:22Z",
    "first_seen": "2026-11-28T18:15:06Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-02-07T05:27:22Z",
    "niches": [
     "cs"
@@ -2297,7 +2866,7 @@
    ],
    "posted": "2026-12-09T05:27:20Z",
    "first_seen": "2026-10-21T16:49:48Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-02-07T05:27:20Z",
    "niches": [
     "sales"
@@ -2397,7 +2966,7 @@
    ],
    "posted": "2026-12-09T03:39:29Z",
    "first_seen": "2026-12-10T00:54:46Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-02-07T03:39:28Z",
    "niches": [
     "ops"
@@ -2447,7 +3016,7 @@
    ],
    "posted": "2026-12-09T03:27:38Z",
    "first_seen": "2026-12-10T00:54:46Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": null,
    "niches": [
     "sales"
@@ -2481,7 +3050,7 @@
    ],
    "posted": "2026-12-09T03:24:10Z",
    "first_seen": "2026-12-10T00:54:46Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": null,
    "niches": [
     "sales"
@@ -2547,7 +3116,7 @@
    ],
    "posted": "2026-12-09T02:16:57Z",
    "first_seen": "2026-12-10T00:54:46Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-02-07T02:16:57Z",
    "niches": [
     "cs"
@@ -2587,7 +3156,7 @@
    ],
    "posted": "2026-12-08T21:48:02Z",
    "first_seen": "2026-12-11T03:28:44Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": null,
    "niches": [
     "sales"
@@ -2748,7 +3317,7 @@
    ],
    "posted": "2026-12-08T18:30:46Z",
    "first_seen": "2026-12-08T21:56:39Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-07T18:30:46Z",
    "niches": [
     "video"
@@ -2810,7 +3379,7 @@
    ],
    "posted": "2026-12-08T15:04:22Z",
    "first_seen": "2026-12-10T00:54:46Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-07T15:04:22Z",
    "niches": [
     "marketing"
@@ -2904,7 +3473,7 @@
    ],
    "posted": "2026-12-08T03:21:41Z",
    "first_seen": "2026-12-08T21:56:39Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": null,
    "niches": [
     "marketing"
@@ -2938,7 +3507,7 @@
    ],
    "posted": "2026-12-08T03:04:31Z",
    "first_seen": "2026-12-08T21:56:39Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": null,
    "niches": [
     "ops"
@@ -3320,7 +3889,7 @@
    ],
    "posted": "2026-12-07T15:56:09Z",
    "first_seen": "2026-12-07T23:49:58Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-06T15:56:09Z",
    "niches": [
     "sales"
@@ -3350,7 +3919,7 @@
    ],
    "posted": "2026-12-07T15:00:05Z",
    "first_seen": "2026-12-07T23:49:58Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-02-05T15:00:04Z",
    "niches": [
     "ai"
@@ -3400,7 +3969,7 @@
    ],
    "posted": "2026-12-07T14:11:25Z",
    "first_seen": "2026-12-10T00:54:46Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-06T14:11:25Z",
    "niches": [
     "video"
@@ -3590,7 +4159,7 @@
    ],
    "posted": "2026-12-07T07:25:32Z",
    "first_seen": "2026-12-07T23:49:58Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-02-05T07:25:32Z",
    "niches": [
     "onboarding"
@@ -3672,7 +4241,7 @@
    ],
    "posted": "2026-12-07T04:04:46Z",
    "first_seen": "2026-12-07T23:49:58Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": null,
    "niches": [
     "marketing"
@@ -3704,7 +4273,7 @@
    ],
    "posted": "2026-12-07T04:03:22Z",
    "first_seen": "2026-12-07T23:49:58Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": null,
    "niches": [
     "ops"
@@ -3850,7 +4419,7 @@
    ],
    "posted": "2026-12-06T22:28:16Z",
    "first_seen": "2026-12-08T21:56:39Z",
-   "last_seen": "2026-12-08T21:56:39Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-02-04T22:28:16Z",
    "niches": [
     "ops"
@@ -4036,7 +4605,7 @@
    ],
    "posted": "2026-12-06T14:56:43Z",
    "first_seen": "2026-12-07T23:49:58Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-02-04T14:56:42Z",
    "niches": [
     "admin"
@@ -4168,7 +4737,7 @@
    ],
    "posted": "2026-12-06T12:45:53Z",
    "first_seen": "2026-12-06T18:43:40Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-02-04T12:45:52Z",
    "niches": [
     "video"
@@ -4218,7 +4787,7 @@
    ],
    "posted": "2026-12-06T12:43:41Z",
    "first_seen": "2026-12-06T18:43:40Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-02-04T12:43:40Z",
    "niches": [
     "sales"
@@ -4300,7 +4869,7 @@
    ],
    "posted": "2026-12-06T08:34:36Z",
    "first_seen": "2026-12-06T18:43:40Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": null,
    "niches": [
     "cs"
@@ -4334,7 +4903,7 @@
    ],
    "posted": "2026-12-06T08:32:28Z",
    "first_seen": "2026-12-06T18:43:40Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": null,
    "niches": [
     "cs"
@@ -4464,7 +5033,7 @@
    ],
    "posted": "2026-12-06T04:07:16Z",
    "first_seen": "2026-12-06T18:43:40Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": null,
    "niches": [
     "onboarding"
@@ -4496,7 +5065,7 @@
    ],
    "posted": "2026-12-06T03:13:41Z",
    "first_seen": "2026-12-06T18:43:40Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": null,
    "niches": [
     "onboarding"
@@ -4530,7 +5099,7 @@
    ],
    "posted": "2026-12-06T03:10:05Z",
    "first_seen": "2026-12-06T18:43:40Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": null,
    "niches": [
     "video"
@@ -4724,7 +5293,7 @@
    ],
    "posted": "2026-12-05T20:18:25Z",
    "first_seen": "2026-12-06T18:43:40Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-02-03T20:18:24Z",
    "niches": [
     "video"
@@ -4754,7 +5323,7 @@
    ],
    "posted": "2026-12-05T19:02:20Z",
    "first_seen": "2026-12-07T23:49:58Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-02-03T19:02:20Z",
    "niches": [
     "admin"
@@ -5314,7 +5883,7 @@
    ],
    "posted": "2026-12-05T12:05:16Z",
    "first_seen": "2026-12-05T18:47:18Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-02-03T12:05:15Z",
    "niches": [
     "admin"
@@ -5492,7 +6061,7 @@
    ],
    "posted": "2026-12-05T10:20:40Z",
    "first_seen": "2026-12-05T18:47:18Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-02-03T10:20:40Z",
    "niches": [
     "onboarding"
@@ -5606,7 +6175,7 @@
    ],
    "posted": "2026-12-05T08:56:17Z",
    "first_seen": "2026-12-05T18:47:18Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-02-03T08:56:17Z",
    "niches": [
     "leadership"
@@ -5802,7 +6371,7 @@
    ],
    "posted": "2026-12-05T04:43:18Z",
    "first_seen": "2026-12-07T23:49:58Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-02-03T04:43:18Z",
    "niches": [
     "leadership"
@@ -5852,7 +6421,7 @@
    ],
    "posted": "2026-12-05T04:33:56Z",
    "first_seen": "2026-12-05T18:47:18Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-02-03T04:33:56Z",
    "niches": [
     "admin"
@@ -6261,7 +6830,7 @@
    ],
    "posted": "2026-12-05T00:21:15Z",
    "first_seen": "2026-12-05T18:47:18Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-04T00:21:15Z",
    "niches": [
     "sales"
@@ -6291,7 +6860,7 @@
    ],
    "posted": "2026-12-05T00:21:14Z",
    "first_seen": "2026-12-05T18:47:18Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-03T06:15:18Z",
    "niches": [
     "cs"
@@ -6513,7 +7082,7 @@
    ],
    "posted": "2026-12-04T21:26:36Z",
    "first_seen": "2026-12-08T21:56:39Z",
-   "last_seen": "2026-12-08T21:56:39Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-02-02T21:26:35Z",
    "niches": [
     "sales"
@@ -6545,7 +7114,7 @@
    ],
    "posted": "2026-12-04T21:20:25Z",
    "first_seen": "2026-12-05T18:47:18Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-02-02T21:20:25Z",
    "niches": [
     "web"
@@ -6639,7 +7208,7 @@
    ],
    "posted": "2026-12-04T20:33:01Z",
    "first_seen": "2026-12-05T18:47:18Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-02-02T20:33:00Z",
    "niches": [
     "sales"
@@ -6816,7 +7385,7 @@
    ],
    "posted": "2026-12-04T17:27:13Z",
    "first_seen": "2026-12-08T21:56:39Z",
-   "last_seen": "2026-12-08T21:56:39Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-02-02T17:27:13Z",
    "niches": [
     "sales"
@@ -6901,7 +7470,7 @@
    ],
    "posted": "2026-12-04T13:12:17Z",
    "first_seen": "2026-12-04T19:03:53Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-02-02T13:12:16Z",
    "niches": [
     "admin"
@@ -7336,7 +7905,7 @@
    ],
    "posted": "2026-12-04T00:45:09Z",
    "first_seen": "2026-12-07T23:49:58Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-02-02T00:45:09Z",
    "niches": [
     "cs"
@@ -7630,7 +8199,7 @@
    ],
    "posted": "2026-12-03T16:40:48Z",
    "first_seen": "2026-12-07T23:49:58Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-02-01T05:21:29Z",
    "niches": [
     "copy"
@@ -8058,7 +8627,7 @@
    ],
    "posted": "2026-12-03T11:05:52Z",
    "first_seen": "2026-12-04T19:03:53Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-02-01T11:05:52Z",
    "niches": [
     "cs"
@@ -8108,7 +8677,7 @@
    ],
    "posted": "2026-12-03T11:02:52Z",
    "first_seen": "2026-12-04T19:03:53Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-02-01T11:02:52Z",
    "niches": [
     "web"
@@ -8609,7 +9178,7 @@
    ],
    "posted": "2026-12-03T05:11:48Z",
    "first_seen": "2026-12-05T18:47:18Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-02-01T05:11:48Z",
    "niches": [
     "sales"
@@ -8770,7 +9339,7 @@
    ],
    "posted": "2026-12-03T03:37:08Z",
    "first_seen": "2026-12-04T19:03:53Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-02-01T03:37:08Z",
    "niches": [
     "cs"
@@ -8884,7 +9453,7 @@
    ],
    "posted": "2026-12-03T02:28:41Z",
    "first_seen": "2026-12-07T23:49:58Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-02-01T02:28:40Z",
    "niches": [
     "cs"
@@ -8956,7 +9525,7 @@
    ],
    "posted": "2026-12-03T01:03:34Z",
    "first_seen": "2026-12-05T18:47:18Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-02-01T01:03:33Z",
    "niches": [
     "admin"
@@ -9080,7 +9649,7 @@
    ],
    "posted": "2026-12-02T23:07:08Z",
    "first_seen": "2026-12-04T19:03:53Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-01T12:10:06Z",
    "niches": [
     "video"
@@ -9110,7 +9679,7 @@
    ],
    "posted": "2026-12-02T23:07:08Z",
    "first_seen": "2026-12-04T19:03:53Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-01T12:03:16Z",
    "niches": [
     "video"
@@ -9140,7 +9709,7 @@
    ],
    "posted": "2026-12-02T20:02:27Z",
    "first_seen": "2026-12-04T19:03:53Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": null,
    "niches": [
     "copy"
@@ -9271,7 +9840,7 @@
    ],
    "posted": "2026-12-02T16:53:01Z",
    "first_seen": "2026-12-03T12:37:42Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-31T16:53:01Z",
    "niches": [
     "sales"
@@ -9351,7 +9920,7 @@
    ],
    "posted": "2026-12-02T16:09:38Z",
    "first_seen": "2026-12-03T12:37:42Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-31T16:09:38Z",
    "niches": [
     "leadership"
@@ -9445,7 +10014,7 @@
    ],
    "posted": "2026-12-02T13:14:31Z",
    "first_seen": "2026-12-03T12:37:42Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-31T13:14:30Z",
    "niches": [
     "ops"
@@ -9588,66 +10157,6 @@
    "tags": []
   },
   {
-   "id": "e35bb99bb278",
-   "title": "Customer Success Account Manager - Digital",
-   "company": "Samsara",
-   "url": "https://weworkremotely.com/remote-jobs/samsara-customer-success-account-manager-digital",
-   "source": "We Work Remotely",
-   "source_type": "board",
-   "src_key": null,
-   "verification": "feed",
-   "sources": [
-    {
-     "name": "We Work Remotely",
-     "url": "https://weworkremotely.com/remote-jobs/samsara-customer-success-account-manager-digital",
-     "type": "board"
-    }
-   ],
-   "posted": "2026-12-02T06:04:15Z",
-   "first_seen": "2026-12-02T07:59:13Z",
-   "last_seen": "2026-12-02T07:59:13Z",
-   "expires": "2027-01-01T06:04:15Z",
-   "niches": [
-    "cs"
-   ],
-   "scope": "worldwide",
-   "countries": [],
-   "location": "Anywhere in the World",
-   "type": "Full-Time",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "4824e67d7443",
-   "title": "Customer Success Account Manager - Basic",
-   "company": "Samsara",
-   "url": "https://weworkremotely.com/remote-jobs/samsara-customer-success-account-manager-basic",
-   "source": "We Work Remotely",
-   "source_type": "board",
-   "src_key": null,
-   "verification": "feed",
-   "sources": [
-    {
-     "name": "We Work Remotely",
-     "url": "https://weworkremotely.com/remote-jobs/samsara-customer-success-account-manager-basic",
-     "type": "board"
-    }
-   ],
-   "posted": "2026-12-02T06:04:14Z",
-   "first_seen": "2026-12-02T07:59:13Z",
-   "last_seen": "2026-12-02T07:59:13Z",
-   "expires": "2027-01-01T06:04:14Z",
-   "niches": [
-    "cs"
-   ],
-   "scope": "worldwide",
-   "countries": [],
-   "location": "Anywhere in the World",
-   "type": "Full-Time",
-   "salary": "",
-   "tags": []
-  },
-  {
    "id": "0fc379bcefff",
    "title": "Implementation Specialist I",
    "company": "Affirm",
@@ -9678,36 +10187,6 @@
    "tags": []
   },
   {
-   "id": "b91e3882e804",
-   "title": "Customer Success Executive",
-   "company": "Ping Identity",
-   "url": "https://weworkremotely.com/remote-jobs/ping-identity-customer-success-executive-1",
-   "source": "We Work Remotely",
-   "source_type": "board",
-   "src_key": null,
-   "verification": "feed",
-   "sources": [
-    {
-     "name": "We Work Remotely",
-     "url": "https://weworkremotely.com/remote-jobs/ping-identity-customer-success-executive-1",
-     "type": "board"
-    }
-   ],
-   "posted": "2026-12-02T06:01:14Z",
-   "first_seen": "2026-12-02T07:59:13Z",
-   "last_seen": "2026-12-02T07:59:13Z",
-   "expires": "2027-01-01T06:01:14Z",
-   "niches": [
-    "cs"
-   ],
-   "scope": "worldwide",
-   "countries": [],
-   "location": "Anywhere in the World",
-   "type": "Full-Time",
-   "salary": "",
-   "tags": []
-  },
-  {
    "id": "cde369890ac9",
    "title": "Amazon Operations Manager (Fully Remote)",
    "company": "Adaptive Teams",
@@ -9725,7 +10204,7 @@
    ],
    "posted": "2026-12-02T05:47:52Z",
    "first_seen": "2026-12-02T07:59:13Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-31T05:47:51Z",
    "niches": [
     "ops"
@@ -9821,7 +10300,7 @@
    ],
    "posted": "2026-12-02T01:00:29Z",
    "first_seen": "2026-12-02T07:59:13Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-31T01:00:29Z",
    "niches": [
     "ops"
@@ -9871,7 +10350,7 @@
    ],
    "posted": "2026-12-01T23:45:59Z",
    "first_seen": "2026-12-10T00:54:46Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2026-12-31T23:45:59Z",
    "niches": [
     "copy"
@@ -9901,7 +10380,7 @@
    ],
    "posted": "2026-12-01T23:44:56Z",
    "first_seen": "2026-12-10T00:54:46Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2026-12-31T23:44:56Z",
    "niches": [
     "copy"
@@ -9931,7 +10410,7 @@
    ],
    "posted": "2026-12-01T22:47:22Z",
    "first_seen": "2026-12-02T07:59:13Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-30T22:47:21Z",
    "niches": [
     "admin"
@@ -9981,7 +10460,7 @@
    ],
    "posted": "2026-12-01T19:27:58Z",
    "first_seen": "2026-12-02T07:59:13Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-30T19:27:58Z",
    "niches": [
     "admin"
@@ -10031,7 +10510,7 @@
    ],
    "posted": "2026-12-01T17:44:01Z",
    "first_seen": "2026-12-10T00:54:46Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2026-12-31T17:44:01Z",
    "niches": [
     "video"
@@ -10061,7 +10540,7 @@
    ],
    "posted": "2026-12-01T16:47:08Z",
    "first_seen": "2026-12-02T07:59:13Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-30T16:47:08Z",
    "niches": [
     "cs"
@@ -10143,7 +10622,7 @@
    ],
    "posted": "2026-12-01T16:38:50Z",
    "first_seen": "2026-12-03T12:37:42Z",
-   "last_seen": "2026-12-08T21:56:39Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-29T23:36:47Z",
    "niches": [
     "web"
@@ -10177,7 +10656,7 @@
    ],
    "posted": "2026-12-01T12:42:08Z",
    "first_seen": "2026-12-02T07:59:13Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-30T12:42:08Z",
    "niches": [
     "admin"
@@ -10207,7 +10686,7 @@
    ],
    "posted": "2026-12-01T11:37:40Z",
    "first_seen": "2026-12-02T07:59:13Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-30T11:37:39Z",
    "niches": [
     "admin"
@@ -10303,7 +10782,7 @@
    ],
    "posted": "2026-12-01T11:11:44Z",
    "first_seen": "2026-12-02T07:59:13Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-30T11:11:44Z",
    "niches": [
     "admin"
@@ -10333,7 +10812,7 @@
    ],
    "posted": "2026-12-01T09:21:40Z",
    "first_seen": "2026-12-02T07:59:13Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-30T09:21:39Z",
    "niches": [
     "cs"
@@ -10411,7 +10890,7 @@
    ],
    "posted": "2026-12-01T06:45:35Z",
    "first_seen": "2026-11-19T18:59:01Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2026-12-18T05:50:07Z",
    "niches": [
     "onboarding"
@@ -10487,7 +10966,7 @@
    ],
    "posted": "2026-12-01T03:59:30Z",
    "first_seen": "2026-12-02T07:59:13Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-30T03:59:29Z",
    "niches": [
     "admin"
@@ -10567,7 +11046,7 @@
    ],
    "posted": "2026-12-01T00:45:31Z",
    "first_seen": "2026-12-02T07:59:13Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-30T00:45:31Z",
    "niches": [
     "sales"
@@ -10597,7 +11076,7 @@
    ],
    "posted": "2026-11-30T23:54:50Z",
    "first_seen": "2026-12-02T07:59:13Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-29T23:54:50Z",
    "niches": [
     "admin"
@@ -10657,7 +11136,7 @@
    ],
    "posted": "2026-11-30T21:11:18Z",
    "first_seen": "2026-11-30T23:24:30Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-29T21:11:17Z",
    "niches": [
     "web"
@@ -10687,7 +11166,7 @@
    ],
    "posted": "2026-11-30T21:10:05Z",
    "first_seen": "2026-11-30T23:24:30Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-29T21:10:04Z",
    "niches": [
     "marketing"
@@ -10767,7 +11246,7 @@
    ],
    "posted": "2026-11-30T17:55:16Z",
    "first_seen": "2026-11-30T23:24:30Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-29T17:55:15Z",
    "niches": [
     "admin"
@@ -10864,7 +11343,7 @@
    ],
    "posted": "2026-11-30T17:14:55Z",
    "first_seen": "2026-11-30T23:24:30Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": null,
    "niches": [
     "cs"
@@ -10896,7 +11375,7 @@
    ],
    "posted": "2026-11-30T17:12:17Z",
    "first_seen": "2026-11-30T23:24:30Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-29T17:12:17Z",
    "niches": [
     "copy"
@@ -11028,7 +11507,7 @@
    ],
    "posted": "2026-11-30T16:58:09Z",
    "first_seen": "2026-11-30T23:24:30Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-29T07:54:25Z",
    "niches": [
     "admin"
@@ -11078,7 +11557,7 @@
    ],
    "posted": "2026-11-30T14:40:32Z",
    "first_seen": "2026-11-30T23:24:30Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-29T14:40:31Z",
    "niches": [
     "video"
@@ -11113,7 +11592,7 @@
    ],
    "posted": "2026-11-30T13:29:47Z",
    "first_seen": "2026-11-30T23:24:30Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": null,
    "niches": [
     "onboarding"
@@ -11145,7 +11624,7 @@
    ],
    "posted": "2026-11-30T13:27:09Z",
    "first_seen": "2026-11-30T23:24:30Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-29T12:46:27Z",
    "niches": [
     "video"
@@ -11207,7 +11686,7 @@
    ],
    "posted": "2026-11-30T06:41:27Z",
    "first_seen": "2026-11-30T23:24:30Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-29T06:41:18Z",
    "niches": [
     "onboarding"
@@ -11269,7 +11748,7 @@
    ],
    "posted": "2026-11-30T01:48:25Z",
    "first_seen": "2026-12-03T12:37:42Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-29T01:48:25Z",
    "niches": [
     "copy"
@@ -11307,7 +11786,7 @@
    ],
    "posted": "2026-11-30T01:41:56Z",
    "first_seen": "2026-11-30T23:24:30Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-29T01:41:56Z",
    "niches": [
     "ops"
@@ -11404,7 +11883,7 @@
    ],
    "posted": "2026-11-30T00:55:09Z",
    "first_seen": "2026-11-30T23:24:30Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-29T00:55:09Z",
    "niches": [
     "video"
@@ -11434,7 +11913,7 @@
    ],
    "posted": "2026-11-30T00:12:20Z",
    "first_seen": "2026-11-30T23:24:30Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-29T00:12:20Z",
    "niches": [
     "sales"
@@ -11484,7 +11963,7 @@
    ],
    "posted": "2026-11-29T16:38:40Z",
    "first_seen": "2026-12-03T12:37:42Z",
-   "last_seen": "2026-12-08T21:56:39Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-27T21:21:40Z",
    "niches": [
     "cs"
@@ -11548,7 +12027,7 @@
    ],
    "posted": "2026-11-29T16:31:49Z",
    "first_seen": "2026-11-30T23:24:30Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-28T16:31:46Z",
    "niches": [
     "admin"
@@ -11598,7 +12077,7 @@
    ],
    "posted": "2026-11-29T14:00:40Z",
    "first_seen": "2026-11-29T18:41:50Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-28T14:00:39Z",
    "niches": [
     "sales"
@@ -11648,7 +12127,7 @@
    ],
    "posted": "2026-11-29T06:04:13Z",
    "first_seen": "2026-12-05T18:47:18Z",
-   "last_seen": "2026-12-10T00:54:46Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-28T06:04:13Z",
    "niches": [
     "sales"
@@ -11774,7 +12253,7 @@
    ],
    "posted": "2026-11-28T18:08:43Z",
    "first_seen": "2026-11-30T23:24:30Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-27T18:08:43Z",
    "niches": [
     "admin"
@@ -11824,7 +12303,7 @@
    ],
    "posted": "2026-11-28T17:57:50Z",
    "first_seen": "2026-11-28T18:15:06Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-27T17:57:50Z",
    "niches": [
     "copy"
@@ -11874,7 +12353,7 @@
    ],
    "posted": "2026-11-28T17:23:07Z",
    "first_seen": "2026-11-28T18:15:06Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-27T17:23:06Z",
    "niches": [
     "copy"
@@ -11988,7 +12467,7 @@
    ],
    "posted": "2026-11-28T15:09:40Z",
    "first_seen": "2026-11-28T18:15:06Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-27T15:09:40Z",
    "niches": [
     "ops"
@@ -12038,7 +12517,7 @@
    ],
    "posted": "2026-11-28T14:19:23Z",
    "first_seen": "2026-12-03T12:37:42Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-27T14:19:23Z",
    "niches": [
     "admin"
@@ -12134,7 +12613,7 @@
    ],
    "posted": "2026-11-28T11:34:50Z",
    "first_seen": "2026-11-30T23:24:30Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-27T11:34:49Z",
    "niches": [
     "admin"
@@ -12184,7 +12663,7 @@
    ],
    "posted": "2026-11-28T11:09:40Z",
    "first_seen": "2026-11-28T18:15:06Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-27T11:09:40Z",
    "niches": [
     "ops"
@@ -12268,7 +12747,7 @@
    ],
    "posted": "2026-11-28T08:55:19Z",
    "first_seen": "2026-12-03T12:37:42Z",
-   "last_seen": "2026-12-10T00:54:46Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-27T08:55:19Z",
    "niches": [
     "onboarding"
@@ -12302,7 +12781,7 @@
    ],
    "posted": "2026-11-28T08:39:19Z",
    "first_seen": "2026-11-30T23:24:30Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-27T08:39:18Z",
    "niches": [
     "admin"
@@ -12352,7 +12831,7 @@
    ],
    "posted": "2026-11-28T08:37:21Z",
    "first_seen": "2026-11-28T18:15:06Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-27T08:37:21Z",
    "niches": [
     "video"
@@ -12434,7 +12913,7 @@
    ],
    "posted": "2026-11-28T08:06:29Z",
    "first_seen": "2026-12-03T12:37:42Z",
-   "last_seen": "2026-12-10T00:54:46Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-27T08:06:29Z",
    "niches": [
     "ai",
@@ -12505,7 +12984,7 @@
    ],
    "posted": "2026-11-28T07:58:55Z",
    "first_seen": "2026-11-28T18:15:06Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-27T07:58:54Z",
    "niches": [
     "leadership"
@@ -12555,7 +13034,7 @@
    ],
    "posted": "2026-11-28T05:26:44Z",
    "first_seen": "2026-12-03T12:37:42Z",
-   "last_seen": "2026-12-03T12:37:42Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-27T05:26:44Z",
    "niches": [
     "ai"
@@ -12590,7 +13069,7 @@
    ],
    "posted": "2026-11-28T03:22:21Z",
    "first_seen": "2026-11-28T18:15:06Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-27T03:22:21Z",
    "niches": [
     "video"
@@ -12665,7 +13144,7 @@
    ],
    "posted": "2026-11-28T00:38:40Z",
    "first_seen": "2026-11-28T18:15:06Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-27T00:38:39Z",
    "niches": [
     "cs"
@@ -12727,56 +13206,6 @@
    "location": "El Salvador",
    "type": "Full Time",
    "salary": "",
-   "tags": []
-  },
-  {
-   "id": "00cb3dbdc3a4",
-   "title": "Remote Executive Assistant - Marketing and Communications Support (LATAM)",
-   "company": "FreedUp",
-   "url": "https://himalayas.app/companies/freedup/jobs/remote-executive-assistant-marketing-and-communications-support-latam",
-   "source": "Himalayas",
-   "source_type": "board",
-   "src_key": null,
-   "verification": "feed",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/freedup/jobs/remote-executive-assistant-marketing-and-communications-support-latam",
-     "type": "board"
-    }
-   ],
-   "posted": "2026-11-28T00:29:11Z",
-   "first_seen": "2026-10-23T10:42:52Z",
-   "last_seen": "2026-12-12T03:22:59Z",
-   "expires": "2026-12-12T20:53:12Z",
-   "niches": [
-    "admin"
-   ],
-   "scope": "countries",
-   "countries": [
-    "Argentina",
-    "Bolivia",
-    "Brazil",
-    "Chile",
-    "Colombia",
-    "Costa Rica",
-    "Cuba",
-    "Dominican Republic",
-    "Ecuador",
-    "El Salvador",
-    "Guatemala",
-    "Honduras",
-    "Mexico",
-    "Nicaragua",
-    "Panama",
-    "Paraguay",
-    "Peru",
-    "Uruguay",
-    "Venezuela"
-   ],
-   "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Boliv",
-   "type": "Full Time",
-   "salary": "USD 800-1.6k / month",
    "tags": []
   },
   {
@@ -12998,7 +13427,7 @@
    ],
    "posted": "2026-11-28T00:21:33Z",
    "first_seen": "2026-11-15T17:11:41Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-11T12:28:43Z",
    "niches": [
     "admin"
@@ -13162,7 +13591,7 @@
    ],
    "posted": "2026-11-28T00:18:26Z",
    "first_seen": "2026-11-21T17:33:11Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-20T02:28:30Z",
    "niches": [
     "cs"
@@ -13212,7 +13641,7 @@
    ],
    "posted": "2026-11-28T00:00:23Z",
    "first_seen": "2026-11-29T18:41:50Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-27T00:00:22Z",
    "niches": [
     "sales"
@@ -13262,7 +13691,7 @@
    ],
    "posted": "2026-11-27T23:40:10Z",
    "first_seen": "2026-11-30T23:24:30Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-26T23:40:10Z",
    "niches": [
     "admin"
@@ -13312,7 +13741,7 @@
    ],
    "posted": "2026-11-27T23:05:35Z",
    "first_seen": "2026-11-29T18:41:50Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-26T23:05:35Z",
    "niches": [
     "sales"
@@ -13444,7 +13873,7 @@
    ],
    "posted": "2026-11-27T21:00:27Z",
    "first_seen": "2026-11-28T18:15:06Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-26T21:00:27Z",
    "niches": [
     "ops"
@@ -13474,7 +13903,7 @@
    ],
    "posted": "2026-11-27T20:38:46Z",
    "first_seen": "2026-11-28T18:15:06Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-26T20:38:46Z",
    "niches": [
     "cs"
@@ -13524,7 +13953,7 @@
    ],
    "posted": "2026-11-27T20:03:36Z",
    "first_seen": "2026-12-12T03:22:59Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-26T20:03:35Z",
    "niches": [
     "ops"
@@ -13556,7 +13985,7 @@
    ],
    "posted": "2026-11-27T19:17:12Z",
    "first_seen": "2026-11-27T19:28:33Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-26T19:17:12Z",
    "niches": [
     "cs"
@@ -13672,7 +14101,7 @@
    ],
    "posted": "2026-11-27T18:27:57Z",
    "first_seen": "2026-11-27T19:28:33Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-26T18:00:13Z",
    "niches": [
     "ops"
@@ -13772,7 +14201,7 @@
    ],
    "posted": "2026-11-27T16:47:34Z",
    "first_seen": "2026-11-27T19:28:33Z",
-   "last_seen": "2026-12-11T03:28:44Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-26T16:47:33Z",
    "niches": [
     "ops"
@@ -13905,7 +14334,7 @@
    ],
    "posted": "2026-11-27T13:35:26Z",
    "first_seen": "2026-11-27T19:28:33Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-26T13:35:25Z",
    "niches": [
     "admin"
@@ -13955,7 +14384,7 @@
    ],
    "posted": "2026-11-27T09:46:53Z",
    "first_seen": "2026-11-27T19:28:33Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": null,
    "niches": [
     "sales"
@@ -13992,7 +14421,7 @@
    ],
    "posted": "2026-11-27T04:27:09Z",
    "first_seen": "2026-11-27T19:28:33Z",
-   "last_seen": "2026-12-11T03:28:44Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-26T03:33:42Z",
    "niches": [
     "ops"
@@ -14139,7 +14568,7 @@
    ],
    "posted": "2026-11-26T18:44:20Z",
    "first_seen": "2026-11-27T19:28:33Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-25T18:44:19Z",
    "niches": [
     "sales"
@@ -14189,7 +14618,7 @@
    ],
    "posted": "2026-11-26T15:13:03Z",
    "first_seen": "2026-11-26T19:37:22Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-25T15:13:02Z",
    "niches": [
     "cs"
@@ -14271,7 +14700,7 @@
    ],
    "posted": "2026-11-26T10:18:21Z",
    "first_seen": "2026-12-02T07:59:13Z",
-   "last_seen": "2026-12-11T03:28:44Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-25T10:18:21Z",
    "niches": [
     "web"
@@ -14324,42 +14753,6 @@
    "type": "Full Time",
    "salary": "",
    "tags": []
-  },
-  {
-   "id": "cff4e3d0f852",
-   "title": "Full Stack Web Engineer (Python & React)",
-   "company": "Oowlish Technology",
-   "url": "https://jobicy.com/jobs/164320-full-stack-web-engineer-python-react-2",
-   "source": "Jobicy",
-   "source_type": "board",
-   "src_key": null,
-   "verification": "feed",
-   "sources": [
-    {
-     "name": "Jobicy",
-     "url": "https://jobicy.com/jobs/164320-full-stack-web-engineer-python-react-2",
-     "type": "board"
-    }
-   ],
-   "posted": "2026-11-26T07:45:10Z",
-   "first_seen": "2026-11-26T19:37:22Z",
-   "last_seen": "2026-12-02T07:59:13Z",
-   "expires": null,
-   "niches": [
-    "web"
-   ],
-   "scope": "countries",
-   "countries": [
-    "Argentina",
-    "Brazil",
-    "Mexico"
-   ],
-   "location": "Argentina, Brazil, Mexico",
-   "type": "Full-Time",
-   "salary": "",
-   "tags": [
-    "Software Engineering"
-   ]
   },
   {
    "id": "5c49f840b614",
@@ -14429,7 +14822,7 @@
    ],
    "posted": "2026-11-26T02:30:39Z",
    "first_seen": "2026-11-26T19:37:22Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-25T02:30:38Z",
    "niches": [
     "onboarding"
@@ -14591,7 +14984,7 @@
    ],
    "posted": "2026-11-24T10:31:32Z",
    "first_seen": "2026-11-25T19:56:43Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": null,
    "niches": [
     "web"
@@ -14659,7 +15052,7 @@
    ],
    "posted": "2026-11-23T00:20:29Z",
    "first_seen": "2026-11-23T22:03:10Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2026-12-22T09:18:59Z",
    "niches": [
     "ops"
@@ -14785,7 +15178,7 @@
    ],
    "posted": "2026-11-22T16:50:34Z",
    "first_seen": "2026-11-22T17:49:51Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-20T23:43:42Z",
    "niches": [
     "cs"
@@ -14967,7 +15360,7 @@
    ],
    "posted": "2026-11-22T05:17:22Z",
    "first_seen": "2026-11-23T22:03:10Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-21T05:17:20Z",
    "niches": [
     "leadership"
@@ -15341,7 +15734,7 @@
    ],
    "posted": "2026-11-20T19:04:26Z",
    "first_seen": "2026-11-21T17:33:11Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-19T19:04:25Z",
    "niches": [
     "video"
@@ -15427,7 +15820,7 @@
    ],
    "posted": "2026-11-20T16:53:23Z",
    "first_seen": "2026-11-24T20:39:46Z",
-   "last_seen": "2026-12-05T18:47:18Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-19T16:53:23Z",
    "niches": [
     "onboarding"
@@ -15494,7 +15887,7 @@
    ],
    "posted": "2026-11-20T05:07:00Z",
    "first_seen": "2026-11-20T18:36:46Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-19T05:07:00Z",
    "niches": [
     "sales"
@@ -15704,7 +16097,7 @@
    ],
    "posted": "2026-11-20T00:53:08Z",
    "first_seen": "2026-11-20T18:36:46Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-19T00:53:07Z",
    "niches": [
     "sales"
@@ -15846,7 +16239,7 @@
    ],
    "posted": "2026-11-19T18:15:42Z",
    "first_seen": "2026-10-31T10:45:40Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2026-12-28T17:06:47Z",
    "niches": [
     "video"
@@ -15911,6 +16304,38 @@
    "tags": []
   },
   {
+   "id": "3f4392cee472",
+   "title": "Video Editor | Honduras",
+   "company": "HireHawk",
+   "url": "https://himalayas.app/companies/hirehawk/jobs/video-editor-honduras",
+   "source": "Himalayas",
+   "source_type": "board",
+   "src_key": null,
+   "verification": "feed",
+   "sources": [
+    {
+     "name": "Himalayas",
+     "url": "https://himalayas.app/companies/hirehawk/jobs/video-editor-honduras",
+     "type": "board"
+    }
+   ],
+   "posted": "2026-11-19T18:09:40Z",
+   "first_seen": "2026-12-13T02:00:09Z",
+   "last_seen": "2026-12-13T02:00:09Z",
+   "expires": "2027-01-12T16:53:21Z",
+   "niches": [
+    "video"
+   ],
+   "scope": "countries",
+   "countries": [
+    "Honduras"
+   ],
+   "location": "Honduras",
+   "type": "Contractor",
+   "salary": "USD 1.5k-1.8k / month",
+   "tags": []
+  },
+  {
    "id": "2d1e78ac74e6",
    "title": "WordPress Developer",
    "company": "Pavago",
@@ -15928,7 +16353,7 @@
    ],
    "posted": "2026-11-19T18:09:24Z",
    "first_seen": "2026-11-15T17:11:41Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-13T17:45:16Z",
    "niches": [
     "web"
@@ -15975,7 +16400,7 @@
    ],
    "posted": "2026-11-19T18:07:42Z",
    "first_seen": "2026-11-18T18:51:52Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-17T17:11:35Z",
    "niches": [
     "web"
@@ -16143,7 +16568,7 @@
    ],
    "posted": "2026-11-19T18:06:27Z",
    "first_seen": "2026-11-20T18:36:46Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-18T18:06:27Z",
    "niches": [
     "sales"
@@ -16198,7 +16623,7 @@
    ],
    "posted": "2026-11-19T18:06:19Z",
    "first_seen": "2026-12-06T18:43:40Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-17T17:05:33Z",
    "niches": [
     "sales"
@@ -16297,7 +16722,7 @@
    ],
    "posted": "2026-11-19T18:03:57Z",
    "first_seen": "2026-11-19T18:59:01Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-18T18:03:57Z",
    "niches": [
     "web"
@@ -16347,7 +16772,7 @@
    ],
    "posted": "2026-11-19T17:46:51Z",
    "first_seen": "2026-11-20T18:36:46Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-03T10:37:22Z",
    "niches": [
     "onboarding"
@@ -16377,7 +16802,7 @@
    ],
    "posted": "2026-11-19T17:33:40Z",
    "first_seen": "2026-10-21T16:49:48Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2026-12-17T11:08:01Z",
    "niches": [
     "sales"
@@ -16410,96 +16835,6 @@
    "tags": []
   },
   {
-   "id": "0085f3701fa3",
-   "title": "Implementation Consultant",
-   "company": "Planful",
-   "url": "https://himalayas.app/companies/planful/jobs/implementation-consultant",
-   "source": "Himalayas",
-   "source_type": "board",
-   "src_key": null,
-   "verification": "feed",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/planful/jobs/implementation-consultant",
-     "type": "board"
-    }
-   ],
-   "posted": "2026-11-19T17:27:26Z",
-   "first_seen": "2026-10-23T10:42:52Z",
-   "last_seen": "2026-12-07T23:49:58Z",
-   "expires": "2026-12-13T00:54:07Z",
-   "niches": [
-    "onboarding"
-   ],
-   "scope": "countries",
-   "countries": [
-    "Costa Rica",
-    "Cuba",
-    "Dominican Republic",
-    "El Salvador",
-    "Guatemala",
-    "Honduras",
-    "Mexico",
-    "Nicaragua",
-    "Panama"
-   ],
-   "location": "Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Belize, Bermuda, Bonaire, Sint Eu",
-   "type": "Full Time",
-   "salary": "USD 85k-100k / year",
-   "tags": []
-  },
-  {
-   "id": "e3a9f95f43ad",
-   "title": "COPYWRITER | COPY, FUNNELS & AUTOMATIONS",
-   "company": "Selection Book",
-   "url": "https://himalayas.app/companies/selection-book/jobs/copywriter-copy-funnels-automations",
-   "source": "Himalayas",
-   "source_type": "board",
-   "src_key": null,
-   "verification": "feed",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/selection-book/jobs/copywriter-copy-funnels-automations",
-     "type": "board"
-    }
-   ],
-   "posted": "2026-11-19T17:26:47Z",
-   "first_seen": "2026-10-19T19:01:20Z",
-   "last_seen": "2026-12-12T03:22:59Z",
-   "expires": "2026-12-12T18:28:27Z",
-   "niches": [
-    "copy"
-   ],
-   "scope": "countries",
-   "countries": [
-    "Argentina",
-    "Bolivia",
-    "Brazil",
-    "Chile",
-    "Colombia",
-    "Costa Rica",
-    "Cuba",
-    "Dominican Republic",
-    "Ecuador",
-    "El Salvador",
-    "Guatemala",
-    "Honduras",
-    "Mexico",
-    "Nicaragua",
-    "Panama",
-    "Paraguay",
-    "Peru",
-    "Uruguay",
-    "Venezuela"
-   ],
-   "location": "Albania, Andorra, Anguilla, Antigua and Barbuda, Argentina, Aruba, Austria, Bahamas, Barba",
-   "type": "Full Time",
-   "salary": "",
-   "tags": []
-  },
-  {
    "id": "090636ddcdca",
    "title": "Freelance Marketing Graphic Designer & Short-Form Video Editor",
    "company": "Express Chipping",
@@ -16517,7 +16852,7 @@
    ],
    "posted": "2026-11-19T17:26:37Z",
    "first_seen": "2026-10-19T19:01:20Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2026-12-13T10:03:35Z",
    "niches": [
     "video"
@@ -16561,7 +16896,7 @@
    ],
    "posted": "2026-11-19T17:23:39Z",
    "first_seen": "2026-11-02T11:09:04Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2026-12-15T06:43:20Z",
    "niches": [
     "web"
@@ -16698,7 +17033,7 @@
    ],
    "posted": "2026-11-19T17:23:24Z",
    "first_seen": "2026-11-26T19:37:22Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2026-12-15T13:35:35Z",
    "niches": [
     "ops"
@@ -16762,7 +17097,7 @@
    ],
    "posted": "2026-11-19T17:18:40Z",
    "first_seen": "2026-11-02T11:09:04Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2026-12-16T13:20:23Z",
    "niches": [
     "onboarding"
@@ -16809,7 +17144,7 @@
    ],
    "posted": "2026-11-19T17:17:47Z",
    "first_seen": "2026-10-24T10:42:22Z",
-   "last_seen": "2026-12-11T03:28:44Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2026-12-16T21:31:31Z",
    "niches": [
     "ops"
@@ -16830,106 +17165,6 @@
    "location": "Argentina, Bolivia, Brazil, Brunei Darussalam, Cambodia, Chile, Colombia, Ecuador, Falklan",
    "type": "Full Time",
    "salary": "USD 3.5k-5k / month",
-   "tags": []
-  },
-  {
-   "id": "543a8a2186bb",
-   "title": "Sales Development Representative (Spanish-Speaking) - LATAM",
-   "company": "Atlantic Talent Services",
-   "url": "https://himalayas.app/companies/atlantic-talent-services/jobs/sales-development-representative-spanish-speaking-latam",
-   "source": "Himalayas",
-   "source_type": "board",
-   "src_key": null,
-   "verification": "feed",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/atlantic-talent-services/jobs/sales-development-representative-spanish-speaking-latam",
-     "type": "board"
-    }
-   ],
-   "posted": "2026-11-19T17:16:46Z",
-   "first_seen": "2026-11-06T17:29:58Z",
-   "last_seen": "2026-12-02T07:59:13Z",
-   "expires": "2027-01-04T21:31:27Z",
-   "niches": [
-    "sales"
-   ],
-   "scope": "countries",
-   "countries": [
-    "Argentina",
-    "Bolivia",
-    "Brazil",
-    "Chile",
-    "Colombia",
-    "Costa Rica",
-    "Cuba",
-    "Dominican Republic",
-    "Ecuador",
-    "El Salvador",
-    "Guatemala",
-    "Honduras",
-    "Mexico",
-    "Nicaragua",
-    "Panama",
-    "Paraguay",
-    "Peru",
-    "Uruguay",
-    "Venezuela"
-   ],
-   "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Boliv",
-   "type": "Full Time",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "fa7217a4a6d5",
-   "title": "Business Development Representative",
-   "company": "Atlantic Talent Services",
-   "url": "https://himalayas.app/companies/atlantic-talent-services/jobs/business-development-representative",
-   "source": "Himalayas",
-   "source_type": "board",
-   "src_key": null,
-   "verification": "feed",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/atlantic-talent-services/jobs/business-development-representative",
-     "type": "board"
-    }
-   ],
-   "posted": "2026-11-19T17:15:46Z",
-   "first_seen": "2026-11-05T18:01:40Z",
-   "last_seen": "2026-12-02T07:59:13Z",
-   "expires": "2027-01-04T08:40:40Z",
-   "niches": [
-    "sales"
-   ],
-   "scope": "countries",
-   "countries": [
-    "Argentina",
-    "Bolivia",
-    "Brazil",
-    "Chile",
-    "Colombia",
-    "Costa Rica",
-    "Cuba",
-    "Dominican Republic",
-    "Ecuador",
-    "El Salvador",
-    "Guatemala",
-    "Honduras",
-    "Mexico",
-    "Nicaragua",
-    "Panama",
-    "Paraguay",
-    "Peru",
-    "Uruguay",
-    "Venezuela"
-   ],
-   "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Boliv",
-   "type": "Full Time",
-   "salary": "",
    "tags": []
   },
   {
@@ -16982,7 +17217,7 @@
    ],
    "posted": "2026-11-19T17:11:29Z",
    "first_seen": "2026-11-02T11:09:04Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2026-12-21T11:02:53Z",
    "niches": [
     "sales"
@@ -17032,7 +17267,7 @@
    ],
    "posted": "2026-11-19T17:10:11Z",
    "first_seen": "2026-11-02T11:09:04Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2026-12-21T16:28:20Z",
    "niches": [
     "web"
@@ -17082,7 +17317,7 @@
    ],
    "posted": "2026-11-19T17:10:11Z",
    "first_seen": "2026-12-02T07:59:13Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2026-12-22T05:53:31Z",
    "niches": [
     "leadership"
@@ -17111,56 +17346,6 @@
    ],
    "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Boliv",
    "type": "Full Time",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "c206da14ccf6",
-   "title": "Web Developer (Marketing Sites)",
-   "company": "Blue Coding",
-   "url": "https://himalayas.app/companies/blue-coding/jobs/web-developer-marketing-sites",
-   "source": "Himalayas",
-   "source_type": "board",
-   "src_key": null,
-   "verification": "feed",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/blue-coding/jobs/web-developer-marketing-sites",
-     "type": "board"
-    }
-   ],
-   "posted": "2026-11-19T17:09:42Z",
-   "first_seen": "2026-11-02T11:09:04Z",
-   "last_seen": "2026-12-02T07:59:13Z",
-   "expires": "2026-12-21T13:32:08Z",
-   "niches": [
-    "web"
-   ],
-   "scope": "countries",
-   "countries": [
-    "Argentina",
-    "Bolivia",
-    "Brazil",
-    "Chile",
-    "Colombia",
-    "Costa Rica",
-    "Cuba",
-    "Dominican Republic",
-    "Ecuador",
-    "El Salvador",
-    "Guatemala",
-    "Honduras",
-    "Mexico",
-    "Nicaragua",
-    "Panama",
-    "Paraguay",
-    "Peru",
-    "Uruguay",
-    "Venezuela"
-   ],
-   "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Boliv",
-   "type": "Part Time",
    "salary": "",
    "tags": []
   },
@@ -17278,7 +17463,7 @@
    ],
    "posted": "2026-11-19T17:08:01Z",
    "first_seen": "2026-10-23T10:42:52Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2026-12-22T00:14:27Z",
    "niches": [
     "sales"
@@ -17488,7 +17673,7 @@
    ],
    "posted": "2026-11-19T17:04:47Z",
    "first_seen": "2026-11-02T11:09:04Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2026-12-23T09:06:23Z",
    "niches": [
     "copy"
@@ -17603,7 +17788,7 @@
    ],
    "posted": "2026-11-19T17:02:57Z",
    "first_seen": "2026-10-28T10:56:01Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2026-12-25T15:30:07Z",
    "niches": [
     "ops"
@@ -17790,7 +17975,7 @@
    ],
    "posted": "2026-11-19T17:02:23Z",
    "first_seen": "2026-11-02T11:09:04Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2026-12-28T05:23:07Z",
    "niches": [
     "admin"
@@ -18000,7 +18185,7 @@
    ],
    "posted": "2026-11-19T17:00:39Z",
    "first_seen": "2026-11-02T11:09:04Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2026-12-30T16:37:54Z",
    "niches": [
     "admin"
@@ -18050,7 +18235,7 @@
    ],
    "posted": "2026-11-19T17:00:02Z",
    "first_seen": "2026-11-02T11:09:04Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2026-12-31T05:06:28Z",
    "niches": [
     "admin"
@@ -18132,60 +18317,10 @@
    ],
    "posted": "2026-11-19T16:59:56Z",
    "first_seen": "2026-11-02T11:09:04Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2026-12-30T16:58:02Z",
    "niches": [
     "onboarding"
-   ],
-   "scope": "countries",
-   "countries": [
-    "Argentina",
-    "Bolivia",
-    "Brazil",
-    "Chile",
-    "Colombia",
-    "Costa Rica",
-    "Cuba",
-    "Dominican Republic",
-    "Ecuador",
-    "El Salvador",
-    "Guatemala",
-    "Honduras",
-    "Mexico",
-    "Nicaragua",
-    "Panama",
-    "Paraguay",
-    "Peru",
-    "Uruguay",
-    "Venezuela"
-   ],
-   "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Boliv",
-   "type": "Full Time",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "70ff6adb5688",
-   "title": "Sales Development Representative",
-   "company": "AltScore",
-   "url": "https://himalayas.app/companies/altscore/jobs/sales-development-representative",
-   "source": "Himalayas",
-   "source_type": "board",
-   "src_key": null,
-   "verification": "feed",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/altscore/jobs/sales-development-representative",
-     "type": "board"
-    }
-   ],
-   "posted": "2026-11-19T16:59:50Z",
-   "first_seen": "2026-11-01T10:49:14Z",
-   "last_seen": "2026-12-02T07:59:13Z",
-   "expires": "2026-12-31T04:33:47Z",
-   "niches": [
-    "sales"
    ],
    "scope": "countries",
    "countries": [
@@ -18282,7 +18417,7 @@
    ],
    "posted": "2026-11-19T16:59:37Z",
    "first_seen": "2026-11-02T11:09:04Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2026-12-30T23:31:53Z",
    "niches": [
     "video"
@@ -18445,7 +18580,7 @@
    ],
    "posted": "2026-11-19T16:53:53Z",
    "first_seen": "2026-11-06T17:29:58Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-05T06:48:40Z",
    "niches": [
     "cs"
@@ -18799,7 +18934,7 @@
    ],
    "posted": "2026-11-19T16:51:40Z",
    "first_seen": "2026-11-09T20:44:13Z",
-   "last_seen": "2026-12-03T12:37:42Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-07T02:10:27Z",
    "niches": [
     "admin"
@@ -18899,7 +19034,7 @@
    ],
    "posted": "2026-11-19T16:51:16Z",
    "first_seen": "2026-11-09T20:44:13Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-07T09:43:20Z",
    "niches": [
     "admin"
@@ -18981,7 +19116,7 @@
    ],
    "posted": "2026-11-19T16:50:47Z",
    "first_seen": "2026-11-09T20:44:13Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-08T02:43:10Z",
    "niches": [
     "onboarding"
@@ -19081,7 +19216,7 @@
    ],
    "posted": "2026-11-19T16:50:47Z",
    "first_seen": "2026-11-09T20:44:13Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-07T18:05:06Z",
    "niches": [
     "onboarding"
@@ -19181,7 +19316,7 @@
    ],
    "posted": "2026-11-19T16:50:47Z",
    "first_seen": "2026-11-09T20:44:13Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-08T07:35:20Z",
    "niches": [
     "ops",
@@ -19282,7 +19417,7 @@
    ],
    "posted": "2026-11-19T16:50:47Z",
    "first_seen": "2026-11-09T20:44:13Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-08T00:44:55Z",
    "niches": [
     "admin"
@@ -19332,7 +19467,7 @@
    ],
    "posted": "2026-11-19T16:50:47Z",
    "first_seen": "2026-11-09T20:44:13Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-07T16:07:02Z",
    "niches": [
     "admin"
@@ -19432,7 +19567,7 @@
    ],
    "posted": "2026-11-19T16:50:47Z",
    "first_seen": "2026-11-09T20:44:13Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-07T11:07:22Z",
    "niches": [
     "admin"
@@ -19618,7 +19753,7 @@
    ],
    "posted": "2026-11-19T16:47:28Z",
    "first_seen": "2026-11-02T11:09:04Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-10T20:29:15Z",
    "niches": [
     "onboarding"
@@ -19668,7 +19803,7 @@
    ],
    "posted": "2026-11-19T16:47:02Z",
    "first_seen": "2026-11-16T20:29:33Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-11T00:03:18Z",
    "niches": [
     "admin"
@@ -19706,7 +19841,7 @@
    ],
    "posted": "2026-11-19T16:47:02Z",
    "first_seen": "2026-11-20T18:36:46Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-11T16:09:43Z",
    "niches": [
     "leadership"
@@ -19851,47 +19986,6 @@
    "tags": []
   },
   {
-   "id": "42fecbc6fdf7",
-   "title": "Marketing AI & Automation Builder",
-   "company": "Property Leads",
-   "url": "https://himalayas.app/companies/property-leads/jobs/marketing-ai-automation-builder",
-   "source": "Himalayas",
-   "source_type": "board",
-   "src_key": null,
-   "verification": "feed",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/property-leads/jobs/marketing-ai-automation-builder",
-     "type": "board"
-    }
-   ],
-   "posted": "2026-11-19T16:43:17Z",
-   "first_seen": "2026-11-12T18:19:42Z",
-   "last_seen": "2026-12-02T07:59:13Z",
-   "expires": "2027-01-11T16:11:22Z",
-   "niches": [
-    "ai"
-   ],
-   "scope": "countries",
-   "countries": [
-    "Argentina",
-    "Bolivia",
-    "Brazil",
-    "Chile",
-    "Colombia",
-    "Ecuador",
-    "Paraguay",
-    "Peru",
-    "Uruguay",
-    "Venezuela"
-   ],
-   "location": "Argentina, Bolivia, Brazil, Chile, Colombia, Ecuador, Falkland Islands (Malvinas), French ",
-   "type": "Full Time",
-   "salary": "USD 3k-4.5k / month",
-   "tags": []
-  },
-  {
    "id": "aa812702cdcb",
    "title": "Staff Customer Success Specialist",
    "company": "Ryz Labs",
@@ -19959,7 +20053,7 @@
    ],
    "posted": "2026-11-19T16:42:34Z",
    "first_seen": "2026-11-14T16:36:53Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-13T06:00:07Z",
    "niches": [
     "video"
@@ -20245,7 +20339,7 @@
    ],
    "posted": "2026-11-19T16:41:45Z",
    "first_seen": "2026-11-16T20:29:33Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-15T00:29:02Z",
    "niches": [
     "sales"
@@ -20275,7 +20369,7 @@
    ],
    "posted": "2026-11-19T16:41:45Z",
    "first_seen": "2026-11-16T20:29:33Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-15T00:22:00Z",
    "niches": [
     "sales"
@@ -20325,7 +20419,7 @@
    ],
    "posted": "2026-11-19T16:41:33Z",
    "first_seen": "2026-11-16T20:29:33Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-14T22:28:46Z",
    "niches": [
     "video"
@@ -20375,7 +20469,7 @@
    ],
    "posted": "2026-11-19T16:41:13Z",
    "first_seen": "2026-11-16T20:29:33Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-15T09:31:55Z",
    "niches": [
     "admin"
@@ -20405,156 +20499,6 @@
    "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Boliv",
    "type": "Full Time",
    "salary": "",
-   "tags": []
-  },
-  {
-   "id": "aad881fcce5e",
-   "title": "E-Commerce Operations Manager | LATAM",
-   "company": "HireHawk",
-   "url": "https://himalayas.app/companies/hirehawk/jobs/e-commerce-operations-manager-latam",
-   "source": "Himalayas",
-   "source_type": "board",
-   "src_key": null,
-   "verification": "feed",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/hirehawk/jobs/e-commerce-operations-manager-latam",
-     "type": "board"
-    }
-   ],
-   "posted": "2026-11-19T16:40:48Z",
-   "first_seen": "2026-11-16T20:29:33Z",
-   "last_seen": "2026-12-02T07:59:13Z",
-   "expires": "2027-01-14T22:13:05Z",
-   "niches": [
-    "ops"
-   ],
-   "scope": "countries",
-   "countries": [
-    "Argentina",
-    "Bolivia",
-    "Brazil",
-    "Chile",
-    "Colombia",
-    "Costa Rica",
-    "Cuba",
-    "Dominican Republic",
-    "Ecuador",
-    "El Salvador",
-    "Guatemala",
-    "Honduras",
-    "Mexico",
-    "Nicaragua",
-    "Panama",
-    "Paraguay",
-    "Peru",
-    "Uruguay",
-    "Venezuela"
-   ],
-   "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Boliv",
-   "type": "Full Time",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "db45d74f890a",
-   "title": "Dental Virtual Assistant | LATAM",
-   "company": "HireHawk",
-   "url": "https://himalayas.app/companies/hirehawk/jobs/dental-virtual-assistant-latam",
-   "source": "Himalayas",
-   "source_type": "board",
-   "src_key": null,
-   "verification": "feed",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/hirehawk/jobs/dental-virtual-assistant-latam",
-     "type": "board"
-    }
-   ],
-   "posted": "2026-11-19T16:40:48Z",
-   "first_seen": "2026-11-17T19:11:22Z",
-   "last_seen": "2026-12-02T07:59:13Z",
-   "expires": "2027-01-15T13:14:22Z",
-   "niches": [
-    "admin"
-   ],
-   "scope": "countries",
-   "countries": [
-    "Argentina",
-    "Bolivia",
-    "Brazil",
-    "Chile",
-    "Colombia",
-    "Costa Rica",
-    "Cuba",
-    "Dominican Republic",
-    "Ecuador",
-    "El Salvador",
-    "Guatemala",
-    "Honduras",
-    "Mexico",
-    "Nicaragua",
-    "Panama",
-    "Paraguay",
-    "Peru",
-    "Uruguay",
-    "Venezuela"
-   ],
-   "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Boliv",
-   "type": "Contractor",
-   "salary": "USD 1k-1.3k / month",
-   "tags": []
-  },
-  {
-   "id": "9510fb3ee1a6",
-   "title": "Bilingual Virtual Assistant",
-   "company": "HireBoost",
-   "url": "https://himalayas.app/companies/hireboost/jobs/bilingual-virtual-assistant",
-   "source": "Himalayas",
-   "source_type": "board",
-   "src_key": null,
-   "verification": "feed",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/hireboost/jobs/bilingual-virtual-assistant",
-     "type": "board"
-    }
-   ],
-   "posted": "2026-11-19T16:40:38Z",
-   "first_seen": "2026-11-17T19:11:22Z",
-   "last_seen": "2026-12-02T07:59:13Z",
-   "expires": "2027-01-15T11:19:47Z",
-   "niches": [
-    "admin"
-   ],
-   "scope": "countries",
-   "countries": [
-    "Argentina",
-    "Bolivia",
-    "Brazil",
-    "Chile",
-    "Colombia",
-    "Costa Rica",
-    "Cuba",
-    "Dominican Republic",
-    "Ecuador",
-    "El Salvador",
-    "Guatemala",
-    "Honduras",
-    "Mexico",
-    "Nicaragua",
-    "Panama",
-    "Paraguay",
-    "Peru",
-    "Uruguay",
-    "Venezuela"
-   ],
-   "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Boliv",
-   "type": "Full Time",
-   "salary": "USD 1.5k-2k / month",
    "tags": []
   },
   {
@@ -20607,7 +20551,7 @@
    ],
    "posted": "2026-11-19T16:40:17Z",
    "first_seen": "2026-11-17T19:11:22Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-16T10:29:55Z",
    "niches": [
     "cs"
@@ -20689,7 +20633,7 @@
    ],
    "posted": "2026-11-19T16:39:52Z",
    "first_seen": "2026-11-18T18:51:52Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-16T23:12:48Z",
    "niches": [
     "cs"
@@ -20699,106 +20643,6 @@
    "location": "Worldwide",
    "type": "Part Time",
    "salary": "",
-   "tags": []
-  },
-  {
-   "id": "d550b3fc0e07",
-   "title": "Dental Virtual Assistant | Colombia",
-   "company": "HireHawk",
-   "url": "https://himalayas.app/companies/hirehawk/jobs/dental-virtual-assistant-colombia",
-   "source": "Himalayas",
-   "source_type": "board",
-   "src_key": null,
-   "verification": "feed",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/hirehawk/jobs/dental-virtual-assistant-colombia",
-     "type": "board"
-    }
-   ],
-   "posted": "2026-11-19T16:39:52Z",
-   "first_seen": "2026-11-20T18:36:46Z",
-   "last_seen": "2026-12-02T07:59:13Z",
-   "expires": "2027-01-16T23:28:31Z",
-   "niches": [
-    "admin"
-   ],
-   "scope": "countries",
-   "countries": [
-    "Argentina",
-    "Bolivia",
-    "Brazil",
-    "Chile",
-    "Colombia",
-    "Costa Rica",
-    "Cuba",
-    "Dominican Republic",
-    "Ecuador",
-    "El Salvador",
-    "Guatemala",
-    "Honduras",
-    "Mexico",
-    "Nicaragua",
-    "Panama",
-    "Paraguay",
-    "Peru",
-    "Uruguay",
-    "Venezuela"
-   ],
-   "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Boliv",
-   "type": "Contractor",
-   "salary": "USD 1k-1.3k / month",
-   "tags": []
-  },
-  {
-   "id": "49b682b49fdb",
-   "title": "Dental Virtual Assistant | Honduras",
-   "company": "HireHawk",
-   "url": "https://himalayas.app/companies/hirehawk/jobs/dental-virtual-assistant-honduras",
-   "source": "Himalayas",
-   "source_type": "board",
-   "src_key": null,
-   "verification": "feed",
-   "sources": [
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/hirehawk/jobs/dental-virtual-assistant-honduras",
-     "type": "board"
-    }
-   ],
-   "posted": "2026-11-19T16:39:52Z",
-   "first_seen": "2026-11-20T18:36:46Z",
-   "last_seen": "2026-12-02T07:59:13Z",
-   "expires": "2027-01-16T21:32:37Z",
-   "niches": [
-    "admin"
-   ],
-   "scope": "countries",
-   "countries": [
-    "Argentina",
-    "Bolivia",
-    "Brazil",
-    "Chile",
-    "Colombia",
-    "Costa Rica",
-    "Cuba",
-    "Dominican Republic",
-    "Ecuador",
-    "El Salvador",
-    "Guatemala",
-    "Honduras",
-    "Mexico",
-    "Nicaragua",
-    "Panama",
-    "Paraguay",
-    "Peru",
-    "Uruguay",
-    "Venezuela"
-   ],
-   "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Boliv",
-   "type": "Contractor",
-   "salary": "USD 1k-1.3k / month",
    "tags": []
   },
   {
@@ -21098,7 +20942,7 @@
    ],
    "posted": "2026-11-18T01:05:08Z",
    "first_seen": "2026-11-18T18:51:52Z",
-   "last_seen": "2026-12-12T03:22:59Z",
+   "last_seen": "2026-12-13T02:00:09Z",
    "expires": "2027-01-17T01:05:07Z",
    "niches": [
     "ops"
@@ -21146,51 +20990,6 @@
    "type": "Contractor",
    "salary": "",
    "tags": []
-  },
-  {
-   "id": "e94578c1c8cb",
-   "title": "Customer Success LATAM",
-   "company": "GitLab",
-   "url": "https://jobicy.com/jobs/161674-customer-success-latam",
-   "source": "Jobicy",
-   "source_type": "board",
-   "src_key": null,
-   "verification": "feed",
-   "sources": [
-    {
-     "name": "Jobicy",
-     "url": "https://jobicy.com/jobs/161674-customer-success-latam",
-     "type": "board"
-    },
-    {
-     "name": "Himalayas",
-     "url": "https://himalayas.app/companies/gitlab-com/jobs/customer-success-latam",
-     "type": "board"
-    },
-    {
-     "name": "We Work Remotely",
-     "url": "https://weworkremotely.com/remote-jobs/gitlab-customer-success-latam",
-     "type": "board"
-    }
-   ],
-   "posted": "2026-11-12T16:51:36Z",
-   "first_seen": "2026-11-13T17:45:53Z",
-   "last_seen": "2026-12-03T12:37:42Z",
-   "expires": null,
-   "niches": [
-    "cs"
-   ],
-   "scope": "countries",
-   "countries": [
-    "Brazil",
-    "Mexico"
-   ],
-   "location": "Brazil, Mexico, USA",
-   "type": "Full-Time",
-   "salary": "",
-   "tags": [
-    "Technical Support"
-   ]
   }
  ]
 }
