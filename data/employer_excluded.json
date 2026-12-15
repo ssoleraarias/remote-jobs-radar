@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T01:55:32Z",
+ "generated_at": "2026-12-15T07:40:26Z",
  "nota": "Vacantes remotas en tus areas que NO se publicaron y por que.",
  "excluded": [
   {
@@ -43,13 +43,6 @@
    "url": "https://stripe.com/jobs/search?gh_jid=7584016",
    "location": "San Francisco, Seattle, New York, Chicago, Remote in the US",
    "reason": "Ubicación fuera de LATAM: San Francisco, Seattle, New York, Chicago, Remote in the US"
-  },
-  {
-   "company": "Stripe",
-   "title": "Customer Success Enablement Business Partner",
-   "url": "https://stripe.com/jobs/search?gh_jid=8293770",
-   "location": "San Francisco; Seattle; Remote",
-   "reason": "Ubicación fuera de LATAM: San Francisco; Seattle; Remote"
   },
   {
    "company": "Stripe",
