@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T04:45:02Z",
+ "generated_at": "2026-12-16T19:55:28Z",
  "nota": "Vacantes remotas en tus areas que NO se publicaron y por que.",
  "excluded": [
   {
@@ -32,6 +32,13 @@
   },
   {
    "company": "Stripe",
+   "title": "Event Strategy & Operations Manager",
+   "url": "https://stripe.com/jobs/search?gh_jid=7584016",
+   "location": "San Francisco, Seattle, New York, Chicago, Remote in the US",
+   "reason": "Ubicación fuera de LATAM: San Francisco, Seattle, New York, Chicago, Remote in the US"
+  },
+  {
+   "company": "Stripe",
    "title": "Fraud Operations Manager",
    "url": "https://stripe.com/jobs/search?gh_jid=8175832",
    "location": "US-Remote",
@@ -43,6 +50,13 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8257502",
    "location": "Remote, US",
    "reason": "Ubicación fuera de LATAM: Remote, US"
+  },
+  {
+   "company": "Stripe",
+   "title": "GTM Business Operations, Manager",
+   "url": "https://stripe.com/jobs/search?gh_jid=8486956",
+   "location": "Chicago, Remote",
+   "reason": "Ubicación fuera de LATAM: Chicago, Remote"
   },
   {
    "company": "Stripe",
@@ -64,6 +78,13 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8384782",
    "location": "San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US",
    "reason": "Ubicación fuera de LATAM: San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US"
+  },
+  {
+   "company": "Stripe",
+   "title": "People Operations Specialist, Offboarding",
+   "url": "https://stripe.com/jobs/search?gh_jid=8438352",
+   "location": "Remote California, USA",
+   "reason": "Ubicación fuera de LATAM: Remote California, USA"
   },
   {
    "company": "Stripe",
