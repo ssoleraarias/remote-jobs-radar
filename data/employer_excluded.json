@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T07:40:26Z",
+ "generated_at": "2026-12-16T04:45:02Z",
  "nota": "Vacantes remotas en tus areas que NO se publicaron y por que.",
  "excluded": [
   {
@@ -29,20 +29,6 @@
    "url": "https://jobs.ashbyhq.com/kit/b7525bff-edb9-4f3e-b6cf-1919c0bcf8a6",
    "location": "Remote; United States",
    "reason": "Ubicación fuera de LATAM: Remote; United States"
-  },
-  {
-   "company": "Stripe",
-   "title": "AMER Data Analyst - Sales Strategy and Operations",
-   "url": "https://stripe.com/jobs/search?gh_jid=8354566",
-   "location": "Chicago, US Remote, SF, NYC, Seattle",
-   "reason": "Ubicación fuera de LATAM: Chicago, US Remote, SF, NYC, Seattle"
-  },
-  {
-   "company": "Stripe",
-   "title": "Campaign Strategy & Operations Manager",
-   "url": "https://stripe.com/jobs/search?gh_jid=7584016",
-   "location": "San Francisco, Seattle, New York, Chicago, Remote in the US",
-   "reason": "Ubicación fuera de LATAM: San Francisco, Seattle, New York, Chicago, Remote in the US"
   },
   {
    "company": "Stripe",
