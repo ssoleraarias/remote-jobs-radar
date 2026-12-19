@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T16:14:49Z",
+ "generated_at": "2026-12-19T15:28:20Z",
  "nota": "Vacantes remotas en tus areas que NO se publicaron y por que.",
  "excluded": [
   {
@@ -57,13 +57,6 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8486956",
    "location": "Chicago, Remote",
    "reason": "Ubicación fuera de LATAM: Chicago, Remote"
-  },
-  {
-   "company": "Stripe",
-   "title": "Marketing Operations Program Manager",
-   "url": "https://stripe.com/jobs/search?gh_jid=8283786",
-   "location": "US Remote",
-   "reason": "Ubicación fuera de LATAM: US Remote"
   },
   {
    "company": "Stripe",
