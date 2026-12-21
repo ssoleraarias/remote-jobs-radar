@@ -1,7 +1,14 @@
 {
- "generated_at": "2026-12-20T15:41:51Z",
+ "generated_at": "2026-12-21T19:49:28Z",
  "nota": "Vacantes remotas en tus areas que NO se publicaron y por que.",
  "excluded": [
+  {
+   "company": "ActiveCampaign",
+   "title": "Customer Success Manager, Fixed-Term — Parental Leave Coverage",
+   "url": "https://jobs.lever.co/activecampaign/a6ade0c1-0a33-4b15-bb08-ca27a9c273aa",
+   "location": "Australia; Australia",
+   "reason": "Ubicación fuera de LATAM: Australia; Australia"
+  },
   {
    "company": "Airtable",
    "title": "Customer Success Manager",
@@ -39,13 +46,6 @@
   },
   {
    "company": "Stripe",
-   "title": "Fraud Operations Manager",
-   "url": "https://stripe.com/jobs/search?gh_jid=8175832",
-   "location": "US-Remote",
-   "reason": "Ubicación fuera de LATAM: US-Remote"
-  },
-  {
-   "company": "Stripe",
    "title": "Growth Marketing Manager, Lifecycle",
    "url": "https://stripe.com/jobs/search?gh_jid=8257502",
    "location": "Remote, US",
@@ -71,13 +71,6 @@
    "url": "https://stripe.com/jobs/search?gh_jid=8384782",
    "location": "San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US",
    "reason": "Ubicación fuera de LATAM: San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US"
-  },
-  {
-   "company": "Stripe",
-   "title": "People Operations Specialist, Offboarding",
-   "url": "https://stripe.com/jobs/search?gh_jid=8438352",
-   "location": "Remote California, USA",
-   "reason": "Ubicación fuera de LATAM: Remote California, USA"
   },
   {
    "company": "Stripe",
